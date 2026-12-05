@@ -188,6 +188,15 @@
   h4.proj{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,2.4vw,1.45rem);line-height:1.2;margin:0 0 1rem;color:var(--text)}
   .prose{max-width:680px}
   .prose p{text-align:left;hyphens:manual;margin:0 0 1rem}
+  /* game projects: each game gets its own title voice, more room between games, shorter lines */
+  #games .sub{padding-top:clamp(3.5rem,7vw,5.5rem)}
+  #games .sub:first-of-type{padding-top:1.5rem}
+  #games .sub + .sub{margin-top:clamp(2.5rem,5vw,4rem);border-top:2px solid var(--edge)}
+  #games .sub > p, #games .sub > ul{max-width:68ch}
+  h4.proj.roach,h4.proj.final{margin:0 0 1.4rem}
+  h4.proj .subt{display:block;font-family:var(--body);font-weight:500;font-style:normal;font-size:1.05rem;letter-spacing:0;line-height:1.4;color:var(--muted);margin-top:.5rem}
+  h4.proj.roach{font-family:"Courier Prime","Courier New",monospace;font-weight:700;font-size:clamp(1.9rem,4.8vw,2.8rem);line-height:1.1;color:#B4CC9E;letter-spacing:.01em}
+  h4.proj.final{font-family:"Anton","Impact","Arial Narrow Bold",system-ui,sans-serif;font-weight:400;font-style:italic;font-size:clamp(2.2rem,5.6vw,3.3rem);line-height:1.05;color:#E39A90;letter-spacing:.04em}
   .prose h5.rolehead{margin-top:2rem}
   .prose h5.rolehead:first-child{margin-top:0}
   .page .pause{margin:.7rem 0 0 !important;text-align:center;font-style:italic;color:var(--muted)}
@@ -286,7 +295,7 @@
       <h2 id="games-h">Proyectos de videojuegos</h2>
 
       <div class="sub">
-        <h4 class="proj">The Roach Approach: ¿Quién necesita un tutorial?</h4>
+        <h4 class="proj roach">The Roach Approach<span class="subt">¿Quién necesita un tutorial?</span></h4>
         <p>¡Un plataformero 2.5D sobre una cucaracha atrapada dentro de una consola de videojuegos retro! Se desarrolló a lo largo de dos meses como proyecto escolar en equipo.</p>
         <p><a href="https://mala-notisia-studios.itch.io/the-roach-approach" target="_blank" rel="noopener">Juega The Roach Approach en itch.io</a></p>
         <figure class="figure small">
@@ -329,7 +338,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Final Form: El problema de la animación de dos cuadros</h4>
+        <h4 class="proj final">Final Form<span class="subt">El problema de la animación de dos cuadros</span></h4>
         <img class="banner" src="images/img-dc4ce0db.jpg" alt="Logo de Final Form, escrito en japonés y en inglés" width="955" height="256">
         <p>Un proyecto de clase roguelike en el que trabajé durante dos meses. Trata sobre un conejo superhéroe que se enfrenta a los mentes criminales detrás de una estafa farmacéutica masiva.</p>
         <p><a href="https://francomv2407.itch.io/final-form" target="_blank" rel="noopener">Juega Final Form en itch.io</a></p>
