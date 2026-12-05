@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franco Montoya Vásquez | Narrative Designer and Game Writer</title>
+<meta name="description" content="Portfolio of Franco Montoya Vásquez, narrative designer and game writer: design philosophy, writing approach and dialogue samples.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/pixelify-sans/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/dm-sans/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/courier-prime/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/courier-prime/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/orbitron/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/michroma/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anton/400.css">
+<style>
+  :root{
+    --bg:#0A1230;          /* page navy */
+    --panel:#111C47;       /* lighter navy for cards and script pages */
+    --edge:#4C5A94;        /* outlines */
+    --line:#26356E;        /* dividers */
+    --text:#E6EBFA;
+    --muted:#A3AFD6;
+    --head:#89B3B3;        /* headings, a softened version of the Harepin teal */
+    --accent:#A9B8DA;      /* links */
+    --shadow:#1B2C6B;
+    --display:"Pixelify Sans Variable","Pixelify Sans","Trebuchet MS",system-ui,sans-serif;
+    --body:"DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
+    --script:"Courier Prime","Courier New",Courier,monospace;
+    --tech:"Orbitron Variable","Orbitron","Trebuchet MS",system-ui,sans-serif;
+    --space:"Michroma","Eurostile","Arial Black",system-ui,sans-serif;
+    --news:"Anton","Impact","Arial Narrow Bold",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;background:var(--bg)}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:1.0625rem;line-height:1.68}
+  a{color:var(--accent);text-underline-offset:3px}
+  a:hover{color:var(--head)}
+  :focus-visible{outline:3px solid var(--head);outline-offset:3px;border-radius:2px}
+  ::selection{background:var(--head);color:var(--bg)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* placeholders for things only the owner can fill in */
+  .todo{outline:1.5px dashed var(--head);outline-offset:2px;border-radius:2px;color:var(--text)}
+
+  /* top bar */
+  header.top{padding:1.25rem 0}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+  .brand{font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--head);text-decoration:none}
+  nav a{font-family:var(--display);font-weight:500;font-size:1.05rem;color:var(--text);text-decoration:none;margin-left:1.4rem}
+  nav a:hover{color:var(--head);text-decoration:underline}
+
+  /* intro */
+  .intro{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start;padding:clamp(1.5rem,5vw,3.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+  .portrait{margin:0;width:100%;aspect-ratio:4/5;border-radius:6px;border:2px solid var(--head);box-shadow:6px 6px 0 var(--shadow);overflow:hidden;background:var(--panel)}
+  .portrait img{display:block;width:100%;height:100%;object-fit:cover}
+  .portrait img.icon{object-fit:contain;padding:16%}
+  .portrait .ph{display:none;height:100%;padding:1rem;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:500;font-size:1rem;color:var(--muted)}
+  .portrait.empty .ph{display:flex}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(2rem,5.2vw,3.5rem);line-height:1.05;margin:0 0 .5rem;color:var(--head)}
+  .role{font-family:var(--display);font-weight:500;font-size:clamp(1.1rem,2.4vw,1.45rem);color:var(--accent);margin:0 0 2.2rem}
+
+  /* sections: one view at a time when JS is on, everything stacked otherwise */
+  section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+  html.js section.view{display:none;border-top:0}
+  html.js section.view.active{display:block}
+  section.about{padding-top:0}
+  h3.lead{font-size:clamp(1.1rem,2.2vw,1.35rem);color:var(--accent);margin:0 0 .9rem}
+  nav a[aria-current="page"]{color:var(--head);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+  h2{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0 0 .6rem;color:var(--head)}
+  h3{font-family:var(--display);font-weight:700;font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.2;margin:0 0 1rem;color:var(--head)}
+  h4{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.3;margin:0 0 .5rem;color:var(--text)}
+  p{margin:0 0 1rem;max-width:62ch}
+  .sub{padding-top:clamp(2.5rem,5vw,4rem)}
+  .sub:first-of-type{padding-top:1.5rem}
+
+  /* screenplay */
+  .page{background:var(--panel);border:1px solid var(--edge);border-radius:4px;padding:clamp(1.25rem,3vw,2rem) clamp(1rem,3vw,2rem);font-family:var(--script);font-size:1rem;line-height:1.5;color:var(--text);max-width:640px}
+  .page.lift{border:2px solid var(--head);box-shadow:6px 6px 0 var(--shadow)}
+  .page p{max-width:none;margin:0}
+  .scene{font-weight:700;margin-bottom:1.2rem !important;color:var(--muted)}
+  .cue{margin:1.1rem 0 0 !important;padding:0;text-align:center;font-weight:700;color:var(--head)}
+  .dial{margin:0 !important;padding:0 8%;text-align:center}
+  .dial.wide{padding:0 5%}
+  .dial .br{display:block}
+  .tag{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:2rem 0 .7rem;color:var(--text)}
+  .tag:first-of-type{margin-top:.5rem}
+
+  /* the line web */
+  .web{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;grid-auto-flow:column;column-gap:clamp(2.75rem,7vw,5.5rem);row-gap:.7rem;margin:2.2rem 0 0}
+  .web h4{margin:0;align-self:end}
+  .web h4 span{color:var(--head)}
+  .chip{position:relative;z-index:1;margin:0;max-width:none;background:var(--panel);border:2px solid var(--edge);border-radius:6px;padding:.65rem .85rem;font-size:.98rem;line-height:1.45}
+  .web svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+  .web path{fill:none;stroke:var(--head);stroke-width:3;stroke-linecap:round}
+  .web circle{fill:var(--head)}
+  .bigarrow{display:block;width:clamp(80px,12vw,120px);margin:2.2rem auto 1.8rem;transform:rotate(-3deg)}
+  .concept{border-left:6px solid var(--head);background:var(--panel);padding:1.3rem 1.5rem;border-radius:0 6px 6px 0;max-width:720px;margin:0 auto}
+  .concept p{font-size:1.1rem;max-width:none}
+  .concept p:last-child{margin-bottom:0}
+
+  /* approach */
+  .steps{list-style:none;margin:1.4rem 0;padding:0;max-width:680px}
+  .steps li{padding:1rem 0;border-top:1px solid var(--line)}
+  .steps li:last-child{border-bottom:1px solid var(--line)}
+  .steps b{font-family:var(--display);font-weight:600;font-size:1.15rem;display:block}
+  .steps span{color:var(--muted)}
+  .asks{list-style:none;margin:1rem 0 1.4rem;padding:.2rem 0 .2rem 1.2rem;border-left:3px solid var(--edge);max-width:680px}
+  .asks li{padding:.3rem 0;font-style:italic;color:var(--muted);font-size:1.02rem}
+
+  /* previous works */
+  h4.roles{font-size:1.4rem;color:var(--head);margin:2.2rem 0 .2rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+  h5.rolehead{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.3;margin:1.3rem 0 .5rem;color:var(--accent)}
+  .traits{list-style:none;margin:1rem 0 1.4rem;padding:0;max-width:680px}
+  .traits li{padding:.7rem 0;border-top:1px solid var(--line)}
+  .traits li:last-child{border-bottom:1px solid var(--line)}
+  .traits b{font-weight:700}
+  .figure{margin:1.2rem 0;max-width:720px}
+  .figure.small{max-width:420px}
+  .figure img{display:block;width:100%;height:auto;border-radius:6px;border:2px solid var(--edge)}
+  .figure figcaption{font-size:.95rem;color:var(--muted);margin-top:.6rem}
+  .credit{font-size:.95rem;color:var(--muted)}
+  .banner{display:block;width:100%;max-width:720px;height:auto;border-radius:6px;border:2px solid var(--edge);margin:0 0 1.2rem}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:880px;margin:1.4rem 0 .5rem}
+  .shots figure,.faceoff figure{margin:0}
+  .shots img{display:block;width:100%;height:auto;border-radius:6px;border:2px solid var(--edge)}
+  .shots figcaption,.faceoff figcaption{font-size:.95rem;color:var(--muted);margin-top:.6rem}
+  .faceoff{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:560px;margin:1.6rem 0}
+  .faceoff .frame{aspect-ratio:1/1;background:var(--panel);border:2px solid var(--edge);border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .faceoff .frame.light{background:#C9D2EC}
+  .faceoff img{max-width:90%;max-height:90%;object-fit:contain}
+  .trio{display:grid;grid-template-columns:1fr;gap:1.2rem;max-width:680px;margin:1.4rem 0 0}
+  .trio figure{margin:0}
+  .trio img{display:block;width:100%;height:auto;border-radius:6px;border:2px solid var(--edge)}
+  .trio figcaption{font-size:.95rem;color:var(--muted);margin-top:.5rem}
+  @media (max-width:620px){.shots,.trio{grid-template-columns:1fr}}
+  .aside{max-width:680px;margin:1.6rem 0;padding:1.1rem 1.3rem;background:var(--panel);border:1px solid var(--edge);border-radius:6px}
+  .aside p:last-child{margin-bottom:0}
+  .lyric{margin:1.2rem 0 0;max-width:680px;padding:1rem 1.3rem;border-left:6px solid var(--accent);background:var(--panel);border-radius:0 6px 6px 0}
+  .lyric p{margin:0 0 .4rem}
+  .lyric cite{font-style:normal;font-family:var(--display);font-weight:500;font-size:1rem;color:var(--muted)}
+  .lyric{display:flex;gap:1.2rem;align-items:flex-start}
+  .lyric img{width:120px;height:120px;object-fit:cover;border-radius:4px;flex:none}
+  @media (max-width:520px){.lyric{flex-direction:column}}
+
+  /* specialties */
+  /* YEEHAW: mission-patch look */
+  .acronym{font-family:var(--space);font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.95rem,2.3vw,1.45rem);line-height:1.7;max-width:28ch;margin:1.4rem 0;padding:1.1rem 1.3rem;border:2px solid var(--edge);border-radius:6px;background:var(--panel)}
+  .acronym b{font-weight:400;color:var(--head);font-size:1.35em}
+  /* Harepin: HUD look */
+  .hud{margin:1.2rem 0;padding:1rem 1.3rem;max-width:560px;background:var(--panel);border-left:4px solid var(--head);border-radius:0 6px 6px 0}
+  .hud p{margin:0;max-width:none;font-family:var(--tech)}
+  .hud .meet{font-size:.9rem;color:var(--muted);letter-spacing:.08em;margin-bottom:.4rem}
+  .hud .full{font-size:clamp(1rem,2.2vw,1.2rem);letter-spacing:.04em;line-height:1.6}
+  .hud .full b{font-weight:900;color:var(--head)}
+  .hud .name{font-size:clamp(2rem,5.5vw,3.2rem);font-weight:800;letter-spacing:.08em;color:var(--head);line-height:1.1;margin-top:.7rem}
+  /* The Quaker: news lower-third in earth tones */
+  .aside.news{padding:0;overflow:hidden;max-width:680px}
+  .aside.news>p{margin:0;padding:1.1rem 1.3rem}
+  .lower-third{display:flex;align-items:stretch}
+  .lt-flag{display:flex;align-items:center;padding:.5rem .9rem;background:#A8442F;color:#F4EAD8;font-family:var(--news);font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.1}
+  .lt-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:.4rem 1.1rem;background:#C8A04E;color:#1A1405}
+  .lt-name{font-family:var(--news);font-size:clamp(1.7rem,4.2vw,2.4rem);letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+  .lt-sub{font-size:.9rem;font-style:italic;line-height:1.3}
+  @media (max-width:460px){.lower-third{flex-direction:column}}
+  .hud .short{font-size:.9rem;color:var(--muted);letter-spacing:.08em;margin-top:.2rem}
+  .art{margin:1.4rem 0 0;max-width:420px}
+  .art .frame{aspect-ratio:1/1;border:2px solid var(--head);border-radius:6px;overflow:hidden;background:var(--panel);box-shadow:6px 6px 0 var(--shadow)}
+  .art img{display:block;width:100%;height:100%;object-fit:cover}
+  .art .ph{display:none;height:100%;padding:1rem;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:500;font-size:1rem;color:var(--muted)}
+  .art.empty .ph{display:flex}
+  .art figcaption{font-size:.95rem;color:var(--muted);margin-top:.9rem}
+
+  .studio-logo{display:block;width:220px;max-width:70%;height:auto;margin:1.5rem 0 1rem;border-radius:8px}
+  .page .act,.page .branch{margin:.9rem 0 0 !important;text-align:left;hyphens:manual;color:var(--muted)}
+  .page .branch{font-weight:700;color:var(--head);margin-top:1.4rem !important}
+  .page .scene{margin-top:1.4rem !important;margin-bottom:0 !important}
+  .page .scene:first-child{margin-top:0 !important}
+  details.script{margin:1.5rem 0;max-width:680px}
+  details.script summary{cursor:pointer;list-style:none;font-family:var(--display);font-weight:600;color:var(--head);padding:.8rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  details.script summary::-webkit-details-marker{display:none}
+  details.script summary::before{content:"+ ";display:inline-block;width:1.2rem}
+  details.script[open] summary::before{content:"\2013 "}
+  details.script[open] summary{margin-bottom:1rem}
+  h4.proj{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,2.4vw,1.45rem);line-height:1.2;margin:0 0 1rem;color:var(--text)}
+  .prose{max-width:680px}
+  .prose p{text-align:left;hyphens:manual;margin:0 0 1rem}
+  .prose h5.rolehead{margin-top:2rem}
+  .prose h5.rolehead:first-child{margin-top:0}
+  .page .pause{margin:.7rem 0 0 !important;text-align:center;font-style:italic;color:var(--muted)}
+  .page .act.cond{color:var(--accent);font-weight:700}
+  .page .card{margin:1.4rem 0;padding:.9rem 0;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);text-align:center}
+  .page .card p{text-align:center;hyphens:manual;color:var(--text)}
+  .page .card p:first-child{font-weight:700;color:var(--head)}
+  .cast{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.25rem;max-width:680px;margin:0 0 1.5rem}
+  .cast dt{font-family:var(--display);font-weight:600;color:var(--head);text-align:left}
+  .cast dd{margin:0;text-align:left;hyphens:manual}
+  .letter .vo{margin:0 0 .6rem}
+  .letter mark{background:rgba(150,196,140,.38);color:var(--text);padding:.1rem .35rem;border-radius:3px}
+  .letter .note{color:var(--muted);font-style:italic;margin:1rem 0 1.5rem}
+  .infs{max-width:760px;margin-top:1rem}
+  .inf{display:flex;gap:1.25rem;align-items:flex-start;padding:1.5rem 0;border-top:1px solid var(--line)}
+  .inf:last-child{border-bottom:1px solid var(--line)}
+  .inf .cover{width:130px;height:auto;border-radius:4px;border:1px solid var(--edge);flex:none}
+  .inf > div{min-width:0}
+  h3.inf-title{font-size:clamp(1.2rem,2.4vw,1.45rem);margin:0 0 .3rem;color:var(--text)}
+  h3.inf-title .yr{font-weight:400;color:var(--muted);font-size:.85em}
+  .inf-tag{font-family:var(--display);font-weight:600;color:var(--head);margin:0 0 .6rem}
+  .inf p{margin:0 0 .6rem}
+  @media (max-width:520px){.inf .cover{width:84px}}
+  .top nav a.lang{margin-left:.35rem;padding-left:.9rem;border-left:1px solid var(--line)}
+  .linklist{list-style:none;margin:1rem 0;padding:0;max-width:680px}
+  .linklist li{padding:.7rem 0;border-top:1px solid var(--line);text-align:left}
+  .linklist li:last-child{border-bottom:1px solid var(--line)}
+  .linklist b{display:inline-block;min-width:6.5rem;font-family:var(--display);font-weight:600;color:var(--head)}
+  footer{padding:2.5rem 0 3.5rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+  footer p{max-width:none}
+
+  /* justified body text; dialogue stays centered */
+  main p,main li{text-align:justify;hyphens:manual}
+  @media (max-width:820px){main p,main li{hyphens:auto}}
+  .page .scene,.hud p,.chip,.role,.tag,.sr,.acronym{text-align:left;hyphens:manual}
+  .page .cue,.page .dial{text-align:center;hyphens:manual}
+
+  @media (max-width:820px){
+    .intro{grid-template-columns:1fr}
+    .portrait{max-width:240px}
+    .web{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;padding-left:4.25rem;row-gap:.6rem}
+    .web h4{margin-top:1.4rem}
+    .web h4:first-of-type{margin-top:0}
+    .dial,.dial.wide{padding:0 2%}
+    nav a{margin-left:0;margin-right:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#about">Franco Montoya Vásquez</a>
+    <nav aria-label="Main">
+      <a href="#about">About me</a>
+      <a href="#games">Game projects</a>
+      <a href="#writing">Writing samples</a>
+      <a href="#specialties">Specialties</a>
+      <a href="#philosophy">Design philosophy</a>
+      <a href="#influences">Influences</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#contact">Contact</a>
+      <a class="lang" href="es.html" lang="es" hreflang="es">Español</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <!-- ABOUT ME -->
+    <section id="about" class="view about" aria-labelledby="about-h">
+    <div class="intro">
+      <figure class="portrait">
+        <!-- To use a photo instead, change the src below to profile.jpg and remove class="icon" -->
+        <img class="icon" src="images/img-a24ac2be.png" alt="Lightning bolt icon">
+      </figure>
+      <div>
+        <h1>Franco Montoya Vásquez</h1>
+        <p class="role">Narrative Designer &amp; Game Writer</p>
+        <h2 id="about-h">About Me</h2>
+        <h3 class="lead">To make a long story short</h3>
+        <p>My name is Franco Montoya, Game Narrative Designer and Writer at your service! I was born in Lima, Peru, in 2002.</p>
+        <p>I am a firm believer that a well-presented game mechanic can tell more stories in one second than Tolkien in 100 years. I am also quite the fan of hyperbole.</p>
+        <p>I created this space to share what I've been working on throughout my time as a Game Design student and to showcase a bit of what's to come in the future.</p>
+      </div>
+    </div>
+    </section>
+
+    <!-- GAME PROJECTS -->
+    <section id="games" class="view" aria-labelledby="games-h">
+      <h2 id="games-h">Game Projects</h2>
+
+      <div class="sub">
+        <h4 class="proj">The Roach Approach: Who needs a tutorial?</h4>
+        <p>A 2.5D Platformer about a cockroach trapped inside a retro games console! It was developed over the course of two months as a school team project.</p>
+        <p><a href="https://mala-notisia-studios.itch.io/the-roach-approach" target="_blank" rel="noopener">Play The Roach Approach on itch.io</a></p>
+        <figure class="figure small">
+          <img src="images/img-7cb9a226.png" alt="Title screen of The Roach Approach in a green handheld palette: a cockroach behind bars, A Mala Notisia Studios game" width="658" height="513">
+          <figcaption>The title screen.</figcaption>
+        </figure>
+
+        <h4 class="roles">My Roles</h4>
+        <h5 class="rolehead">Narrative Designer</h5>
+        <p>My task was to introduce the game's mechanics and level-unique features. Instead of resorting to a conventional tutorial, I made it so that the people who lived outside the console spoke in ways that would give hints to the cockroach as to how to proceed.</p>
+        <p>The game's signature mechanic was about placing smaller bugs called BIT-Ls into electrical sockets to trigger mechanisms such as activating platforms.</p>
+        <figure class="figure">
+          <img src="images/img-de4cc050.jpg" alt="Screenshot: small orange cube-shaped BIT-L bugs on a circuit board, one inside a glowing spring" width="1200" height="544">
+          <figcaption>BIT-Ls in action.</figcaption>
+        </figure>
+
+        <h5 class="rolehead">Writer</h5>
+        <p>Then, it was time to put things into words.</p>
+        <div class="page">
+          <p class="cue">MA</p>
+          <p class="dial">Guy! Why is this damn TV not working? I can’t turn it on!</p>
+          <p class="cue">GUY</p>
+          <p class="dial">I don’t know…have you tried plugging it in?</p>
+          <p class="cue">MA</p>
+          <p class="dial">What’s that about pudding?</p>
+          <p class="cue">GUY</p>
+          <p class="dial">You put the plug…IN THE SOCKET!</p>
+        </div>
+        <div class="trio">
+          <figure>
+            <img src="images/img-25cd3f37.jpg" alt="In-game screenshot: Guy's blue speech bubble reads 'I don't know... Have you tried plugging it in?'" width="1100" height="484">
+          </figure>
+          <figure>
+            <img src="images/img-665724dd.jpg" alt="In-game screenshot: Ma's red speech bubble reads 'What's that about pudding?'" width="1100" height="478">
+          </figure>
+          <figure>
+            <img src="images/img-b98fb7c5.jpg" alt="In-game screenshot: Guy's blue speech bubble reads 'You put the plug in the socket!'" width="1100" height="478">
+          </figure>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj">Final Form: The two-frame animation problem</h4>
+        <img class="banner" src="images/img-dc4ce0db.jpg" alt="Final Form title logo, written in Japanese and English" width="955" height="256">
+        <p>A roguelike class project I worked on over the span of two months. It's about a rabbit superhero taking on the crimelords behind a mass pharmaceutical scam.</p>
+        <p><a href="https://francomv2407.itch.io/final-form" target="_blank" rel="noopener">Play Final Form on itch.io</a></p>
+        <p class="credit">All art in Final Form is by my good friend Daniel Martin. Find more on <a href="https://epanadiplosis.itch.io/" target="_blank" rel="noopener">his itch.io page</a>.</p>
+
+        <div class="shots">
+          <figure>
+            <img src="images/img-bb46a551.jpg" alt="Screenshot: Uzagin the rabbit hero standing in the city while Harepin says it's crook season" width="1200" height="677">
+            <figcaption>Exploring the city with Harepin.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/img-a3746103.jpg" alt="Screenshot: grid combat against a giant snail boss holding a stop sign" width="1200" height="669">
+            <figcaption>Grid combat: jumping between spaces to dodge attacks.</figcaption>
+          </figure>
+        </div>
+
+        <h4 class="roles">My Roles</h4>
+        <h5 class="rolehead">Narrative &amp; Combat Designer</h5>
+        <p>Considering the short time we had to finalize this project and having set our goal to use pixel-art characters, I figured that it would save us some resources to make the protagonist only able to move by jumping (a two-frame animation).</p>
+        <p>This creative choice ended up shaping several aspects of the gameplay and worldbuilding:</p>
+        <ul class="traits">
+          <li><b>The hero's origin story:</b> A hero who gained the ability to jump to extreme heights at the cost of losing all other forms of mobility.</li>
+          <li><b>The plot:</b> A drug that gives people extraordinary abilities at the cost of hindering one of their key bodily functions.</li>
+          <li><b>The villains:</b> Other victims of the drug, who are blind to its downsides.</li>
+          <li><b>The combat system:</b> Involves jumping between spaces of a grid to avoid enemy attacks.</li>
+        </ul>
+        <div class="faceoff">
+          <figure>
+            <div class="frame"><img src="images/img-fb28fbf8.png" alt="Portrait of Uzagin the rabbit hero in a red hood and scarf"></div>
+            <figcaption>Uzagin the rabbit hero</figcaption>
+          </figure>
+          <figure>
+            <div class="frame light"><img src="images/img-33f24fe4.png" alt="The Quaker, a mole in a hat and scarf, holding a spiked flail"></div>
+            <figcaption>The Quaker</figcaption>
+          </figure>
+        </div>
+        <div class="aside news">
+          <div class="lower-third">
+            <span class="lt-flag">Breaking news</span>
+            <div class="lt-body">
+              <span class="lt-name">The Quaker</span>
+              <span class="lt-sub">We dig deeper…</span>
+            </div>
+          </div>
+          <p>My favorite character in this game and sworn arch nemesis of the protagonist, Uzagin the rabbit hero. He's a J. Jonah Jameson-style journalist with mole powers who despises Uzagin and digs holes around the city to frame him as a criminal. (What other animal lives underground other than a mole? A rabbit! It's the perfect setup.)</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- WRITING SAMPLES -->
+    <section id="writing" class="view" aria-labelledby="writing-h">
+      <h2 id="writing-h">Writing Samples</h2>
+
+      <div class="sub">
+        <h4 class="proj">Movie Adaptation Sample</h4>
+        <p>As a class exercise, we were tasked to adapt a movie into a videogame, and my team's movie was Crouching Tiger, Hidden Dragon.</p>
+        <p>Instead of simply replicating kung-fu action scenes, I had the idea to turn the concept into a rhythm game about actors rehearsing for a theatre play adaptation of Crouching Tiger, Hidden Dragon.</p>
+        <p>This scene happens when Janet Young (playing Jen Yu) has a conversation with Leonard Doyle (playing Lo Dark Cloud) about their acting styles.</p>
+        <p>The play's director, a fictional descendant of Wang Dulu, is obsessed with sticking to the source material and puts down anyone who goes off script. However, after seeing Janet's tendency to improvise with a fiery passion synonymous with Jen Yu, she is conflicted about how to proceed with her vision.</p>
+        <p>Doyle is trying to convince Janet to embrace her own acting style, at the risk of angering the strict director Wang.</p>
+
+        <details class="script">
+          <summary>Read the scene: “Improv in Division St”</summary>
+          <div class="page">
+            <p class="scene">EXT. CHINATOWN - NIGHT</p>
+            <p class="act">Janet Young and Leonard Doyle walk beside each other in the Chinatown area. It's raining, yet the crowded streets shine bright with neon lights adorning the buildings.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">I was meaning to ask Jan, how do you do it?</p>
+            <p class="cue">JANET</p>
+            <p class="dial">...</p>
+            <p class="act">Janet looks confused.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">I see the look in Wang's eye when she sees Jen Yu. I can't tell if she's about to scold you or start tearing up from joy.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">I'm not sure of what you mean. I just do my job and she does hers...</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">To this day I haven't met a single person who is able to get on her nerves like that. It's as if she's frustrated at your acting, yet desperate to have you on stage at the same time.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">Your point being...</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">She is never like that with the rest of us. To her we're just playthings...but you...I think you mean a lot more to her than you think. You know, I have always hated Wang, but even tyrants are no match for the power of the Greek Chorus. Art pierces through hearts of steel...even Wang's...and even mine...</p>
+            <p class="act">Leonard looks down.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">W-what I mean is...I think the way she holds the character of Jen Yu so dear to her heart is in conflict with her obsession with the play. After all, what she cares about the most is the work of her family and the message that it carries...even if everything else she does contradicts it. Still, she can't help but empathize with you-... I mean Jen's fighting spirit because she knows it better than anyone. I think that's… why she chose you...</p>
+            <p class="act">Janet blushes.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">W-what are you saying?</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">I am saying what I have been telling you from the very start. You're better off just being Janet. Wang can scream all she wants, but she will never get rid of you.</p>
+            <p class="act">The pair approaches the Statue of Confucius. Janet stops walking abruptly.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">Look, Doyle, I can understand why you're so enthusiastic about my performance and I am sorry Wang and Broadway are making things difficult for you… But you're asking me to risk everything I have worked for all these years, just because of some hunch...</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">So the Janet I saw back at the improv club, ditching the spear for a warrior's sword… Was that just some hunch?</p>
+            <p class="cue">JANET</p>
+            <p class="dial">No, Doyle, it wasn’t just some hunch. From the bottom of my heart I thank you for showing me this new side to acting, but you have to understand I am not Jen Yu. I can't be Jen Yu. I am an actress and at some point I have to draw the line.</p>
+            <p class="act">Leonard chuckles.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">You don't get it. I am not asking you to become someone else. I want you to be everything that's you, deep at the center of your being… I stole that from him, by the way.</p>
+            <p class="act">Leonard points at the statue.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">B-but I am not Confucius… I am Leonard Doyle, who thinks these words are perfect to tell you what I've been meaning to tell you all this time.</p>
+            <p class="act">Leonard stares deeply at Janet.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Janet, us actors have a holy duty to carry messages through time, messages that you, me and people from three centuries ago can understand and empathize with. Sometimes, Leonard needs Confucius and maybe, some other time, the old geezer might need me.</p>
+            <p class="act">Janet starts tearing up.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">You are so unfair.</p>
+            <p class="act">Leonard laughs and cleans Janet's tears with his fingers. Then, he jumps to the opposite end of the frame.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">No, Janet… I am...Dark Cloud! Dark Cloud is coming!</p>
+            <p class="act">Janet laughs.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">Shut up! Are we really doing this in the middle of the street? Wait, I don't have my lines...</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Don't touch the women!</p>
+            <p class="act">Janet pulls out her phone and looks for the script, but before she can find it, Leonard snatches it away.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Come get your comb!</p>
+            <p class="scene">FADE TO:</p>
+            <p class="scene">EXT. - DESERT - DAY</p>
+            <p class="act">The scene transitions into the desert area from Crouching Tiger, Hidden Dragon. A playable fight sequence begins between Jen Yu and Lo Dark Cloud.</p>
+            <p class="cue">DARK CLOUD</p>
+            <p class="dial">Hurry back to your mother!</p>
+            <p class="cue">JEN YU</p>
+            <p class="dial">Not until you give me my damn…</p>
+            <p class="act">The player is prompted to select between the words 'comb' and 'phone'. This decision will be key to unlock the romance narrative branch.</p>
+            <p class="branch">If Janet selects 'comb':</p>
+            <p class="cue">JEN YU</p>
+            <p class="dial">...comb back!</p>
+            <p class="act">The fight sequence finishes.</p>
+            <p class="scene">FADE TO:</p>
+            <p class="scene">EXT. CHINATOWN - NIGHT</p>
+            <p class="act">The scene transitions to the previous Chinatown environment.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Ok...princess, that's enough.</p>
+            <p class="act">They both laugh.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">Thank you, Doyle, I needed this.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Anytime Jan. Let's go home.</p>
+            <p class="branch">If Janet selects 'phone':</p>
+            <p class="scene">FADE TO:</p>
+            <p class="scene">EXT. CHINATOWN - NIGHT</p>
+            <p class="act">The scene transitions to the previous Chinatown environment. Janet gets carried away and tackles Doyle.</p>
+            <p class="cue">JEN YU</p>
+            <p class="dial">...phone back!</p>
+            <p class="act">The fight sequence finishes.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Wow...that's not the Jen I know...</p>
+            <p class="act">Janet quickly steps aside.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">S-sorry, I...Oh, my! You're all covered in dirt!</p>
+            <p class="act">Janet helps Leonard get up.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">Say what you will Janet...but I think you punch harder than the warrior princess herself...hehehe...</p>
+            <p class="cue">JANET</p>
+            <p class="dial">I...I'm sorry...W-wait that's rude!</p>
+            <p class="act">Janet pouts.</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">But I love that about you. You can deny it all you want, but your fighting spirit will always be there to astonish us.</p>
+            <p class="act">Janet looks uneasy.</p>
+            <p class="cue">JANET</p>
+            <p class="dial">I-I just tackled you in public...but hey, you can count on me to do it any day!</p>
+            <p class="cue">LEONARD</p>
+            <p class="dial">And what about every day?</p>
+            <p class="act">Doyle gently holds Janet's hand. The player is now prompted to pull their hand away or hold hands tightly.</p>
+            <p class="branch">If Janet pulls away, both characters walk home awkwardly.</p>
+            <p class="branch">If Janet chooses to hold hands they both walk together into the distance.</p>
+            <p class="scene">FADE TO BLACK.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj">One-shot practice</h4>
+        <p><em>You can't go wrong with writing Spider-Man; just make sure it goes wrong for him!</em></p>
+        <p>This is another class exercise, where we had 30 minutes to put together a game adaptation of our choice. I picked a turn-based tactics game starring Spider-Man, with Mac Gargan's Scorpion as the main villain and the classic banter between the two.</p>
+
+        <details class="script">
+          <summary>Read the scene: “Spider-Man Tactical”</summary>
+          <div class="page">
+            <p class="scene">INT. THE BUSY STREETS OF NEW YORK - JOE'S PIZZA - NIGHT</p>
+            <p class="act">It's a busy day at Joe's Pizza. Orders are coming out of the oven at full speed, but not enough to cover today's demand.</p>
+            <p class="cue">MANAGER (O.S.)</p>
+            <p class="dial">Three large pepperoni pizzas ready to go! Look alive people, or I’ll make sure it’s the opposite!</p>
+            <p class="cue">PART TIMER (O.C.)</p>
+            <p class="dial">Uber drivers are piling up over here. We need those veggie supremes ASAP!</p>
+            <p class="cue">MANAGER</p>
+            <p class="dial">I don't pay you to complain, Watson. You keep swinging that dough and shut the hell up, will ya?</p>
+            <p class="cue">PART TIMER 2</p>
+            <p class="dial">Yo, MJ is Parker back from delivery yet?</p>
+            <p class="cue">PART TIMER</p>
+            <p class="dial">He's busy...</p>
+            <p class="cue">MANAGER</p>
+            <p class="dial">And he’s fired! Now get back to work you two!</p>
+            <p class="cue">PART TIMER</p>
+            <p class="dial">That's the third time this week. Where is that jerk?</p>
+            <p class="scene">CUT TO:</p>
+            <p class="scene">EXT. THE BUSY STREETS OF NEW YORK - PARK AVENUE - NIGHT</p>
+            <p class="act">The scene changes to a car chase on Park Avenue. Scorpion (Mac Gargan) has implemented a new type of camouflage to his armor and he is after Peter Parker. Scorpion throws a car at Spider-Man that pushes him into a concrete wall.</p>
+            <p class="cue">SPIDER-MAN (IN PAIN)</p>
+            <p class="dial">Oh, I'm right here. Peter Parker in the flesh, v-very wounded flesh! And Mr. Invisible Man, that's Mac Gargan...he's a sweetheart.</p>
+            <p class="cue">SCORPION</p>
+            <p class="dial">Heh...!</p>
+            <p class="act">Spider-Man gets up unfazed.</p>
+            <p class="cue">SPIDER-MAN</p>
+            <p class="dial">You know Gargan, I'm all for spontaneous folks, but I'm pretty sure that Invisible Man business is someone else's IP.</p>
+            <p class="act">The player is then prompted to use the new Spider suit's visibility enhancer, which hijacks Gargan's suit and disables his new system.</p>
+            <p class="cue">SCORPION</p>
+            <p class="dial">I will pierce through you and then tear you to shreds!</p>
+            <p class="cue">SPIDER-MAN</p>
+            <p class="dial">My point still stands, Scorpion. Ever heard of Sue Storm?</p>
+            <p class="cue">SCORPION</p>
+            <p class="dial">I’ve heard enough of you!</p>
+            <p class="cue">SPIDER-MAN</p>
+            <p class="dial">Geez! Kids these days… all they know is so MCU level. What a poser!</p>
+            <p class="act">Spider-Man defeats Scorpion and ties him up in webs.</p>
+            <p class="cue">SPIDER-MAN (CONT'D)</p>
+            <p class="dial">Another day, another loss for copyright infringement...</p>
+            <p class="act">Spider-Man looks disappointed at the destroyed boxes of pizza that he was supposed to deliver.</p>
+            <p class="cue">SPIDER-MAN (CONT'D)</p>
+            <p class="dial">...and another loss for me.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj">Blackwater Rodeo</h4>
+        <p>Another group project, where we had to come up with a character network and structure a tale in the style of a hero's journey.</p>
+        <p>Ours was a story of cowboys and pirates in search of a mysterious whale that spewed oil instead of water. Whoever found it was promised eternal wealth.</p>
+        <p>My contribution was to write a small fragment, in novel format, describing the opening acts of the tale.</p>
+
+        <details class="script">
+          <summary>Read the fragment: “Blackwater Rodeo”</summary>
+          <div class="prose">
+          <h5 class="rolehead">Prologue</h5>
+          <p>At the end of the day, there ain’t no mystery ‘round these parts. Heed my words, gentlemen! Dance to our crew’s waltz, our lullaby, if you may! - said I, in a cunning and pretentious tone, fueled solely by nostalgia for my master’s soles.</p>
+          <p>-Oi, Cletus, get this loonie outta here! - screams the barman in distress, for he is fearful, as they should, to that which is not within the spectrum of a recipe.</p>
+          <p>-All good, Officer? - the voluptuous man, arms exposed, staring menacingly at my formerly white, today darkened attire, mocks</p>
+          <p>All is well - three 44 caliber friends poked a hole in the shack’s roof (checked the box myself) - the room is quiet, and I presume it is my cue to proceed, Officer</p>
+          <p>All sit down.</p>
+          <h5 class="rolehead">Act 1: Man-O-War</h5>
+          <p>Oh, the spiced ocean breeze, repulsive as ever! North winds howl mighty, ignorant to the brave stallion that cuts right through them. Such is the way of the crew, immersed in airy moisture, such one that paints steel and enlarges the yellowish oak that binds those free spirits aboard.</p>
+          <p>-Riley, honey, do me a favor and call them slackers to deck - the commander kicks the doors open and spits to Poseidon’s honor, with pristine accuracy.</p>
+          <p>-The name’s Miss O’Malley, cap’n! Don’t ye go ‘round disrespecting me woman…ye old geezer! - the bald individual drowns in Scotch as he embraces the mast.</p>
+          <p>-Oi birdie! Give ‘em a flogging, will ya? - Demands the tomboyish lady. Gently as her push reaches the private, do her eyes pierce through the drunkard’s hopes of ever finding a night of unholy pleasure.</p>
+          <p>-Ah… - There he is, the one and only, paper in hand as he should - Pardon, milady. ’m not certain if…</p>
+          <p>-One step closer, and I will skin you alive, kid! - vomit, brown, lumps, three sheets to the wind</p>
+          <p>-Don’t mind the bastard, No beard. Nick’s made his fair share of screwups this week, and my bullets might get to him before he’s done with that pint. - Lady Goldsby seems to have some disdain for Mr. O’Malley</p>
+          <p>-Aye, milady - There he is again, the man of the hour, be patient with him, I beg you</p>
+          <p>-Very well, sallywags, all hands on deck! - Captain Richelli calls attention, but to no avail - Quit yer scuttlebutt, selvaggi di merda!</p>
+          <p>All gather ‘round his grace.</p>
+          <p>-’Twas but a decade yonder that our humble Man-O-War set sail away from Oico Bay. Makes a darn sight to see. Warriors by day, brothers by night, ‘mongst grog and chantey, la mia famiglia! - he raises arms as they all cheer and swear oath in unison:</p>
+          <p>No wind, no rain, not ‘em wenches in white cog n’ fancy blunderbuss have been enough to sink her down. ‘Tis better off in our hands after all.</p>
+          <p>- But this ain’t no time to lay low, lads…and lady - his grace glances at Miss Goldsby as the mood suddenly dims - for there is still one more labor left for our noble chariot. - The captain firmly stomps on the ground.</p>
+          <p>-Cut the bollocks, already! What in Blackbeard’s soup is going on? - Drunk Nicky, ignored, fails at popularizing his impertinence</p>
+          <p>- Smithee, the Whale of Fortune. We found her. - a standing ovation follows Miss Goldsby’s claims, as she cuts to the chase and rightfully kicks Nick in the buttocks - Faint traces of black ink have been found past the Northern Region. It ain’t much, but it’s our biggest lead yet. First, we shall set sail to Gaia Island for preparations, and be sure to hide the cannons so we don’t get in trouble with ‘you know who’.</p>
+          <p>-Oi, who put ya in charge, honey? - Nick is as invisible to the lady as he is close to passing out</p>
+          <p>-There is a problem, however…You see, I heard a rumor… - slinky Willy tries to speak in a serious tone, poor fella, never fit for these waters (and there was no problem)</p>
+          <p>-Shut up, apple boy! - It’s Nick, once again, somehow still in one piece</p>
+          <p>-One more strike O’Malley, and ye ain’t walking the plank, the plank is goin’ right up yer..! - Ridley Goldsby attempts to discipline the man, but there is always one above with the final word</p>
+          <p>-Ye heard the lady! - The captain held high regards for Ridley, yet at times such, there ain’t no time for idle chit chat aboard the Man-O-War - Get a move on, you animals! Windward to Carthos Island!</p>
+          <h5 class="rolehead">Act 2: World Binder &amp; The Troublemakers</h5>
+          <p>As the Man-O-War set sail towards the town of Carthos, the three youngest crew members were given a one of a kind responsibility.</p>
+          <p>-Can’t believe it’s us who get to clean up after bollocks’ mess. Am I right, birdie? I be gettin’ me hands filthy while all ’em good for nothing old fellas sit around waiting for pigs to fall from the skies or somethin’ - Ridley pouts as she drags drunk O’Malley back to his chambers.</p>
+          <p>The private is startled.</p>
+          <p>-W-with respect m’lady, I believe it unwise to speak ill of Sir O’Malley…or any of our superiors for that matter.</p>
+          <p>-No beard’s right Ridley, I’d keep it down if I were you - Willy thinks ahead to save his own butt</p>
+          <p>-Nay! Birdie calls fat hogs ‘superiors’ like boy’s their damn dog! God forbid I kneel before another one of them bilge-sucking carouses! - Ridley speaks out loud</p>
+          <p>-What do you mean ‘another’, honeybun? You just got ‘ere last week! - asks a crewmate from afar</p>
+          <p>-Perhaps daddy didn’t treat her right? If you know what I mean… - a nearby pirate replies</p>
+          <p>-Oi city girl! Finish with Nick so you can bring some fun to us! - these men are sick</p>
+          <p>-Oh y’all are dead meat! - Ridley tries to approach the men, but Will takes a sudden cowardly stance in between her and the crew</p>
+          <p>-Zip it…h-honeybun! - Willy fails miserably at ensuring his own safety</p>
+          <p>Seconds before Ridley’s raging fist collided with apple boy’s cheek, a valiant knight stood in the name of peace</p>
+          <p>-I-I insist m’lady, me best advice is to not badmouth our dear comrades - T’was none other than Cecil Noebeard in the flesh</p>
+          <p>-Oh, not you too, birdie!</p>
+          <p>-Kid’s got some tongue for a hillbilly, but that shows he got more brains than ye both - A faint voice is heard as Nick wakes from his slumber - If ye rascals keep opening yer lil’ mouths like that, buckos will speak to the cap’n about your…misbehavior.</p>
+          <p>-And then, we’re as good as dead, right? - asks Willy as he glances at Miss Goldsby</p>
+          <p>-Not quite, apple boy. One day, you’ll learn that there is more to life that ‘kill or be killed’ - Nick, in the midst of an afternoon hangover, reaches out for his pocket - It ain’t a matter of if, but how.</p>
+          <p>Mister O’Malley throws a match at the ground and flaming sparks follow a trail all the way to the mocking Pirate’s butt.</p>
+          <p>-Thar she blows! - little Willy screams. Fear rises, along with tidal waves</p>
+          <p>-That ain’t no whale kid, that’s a damned tentacle! - Richelli calls attention once more - All right, hands! Slaughter stations, let’s bring her home to Molly!</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj">Web of Judgment</h4>
+        <p>An unreleased horror game, developed as a team project with Mala Notisia Studios, about a fly trapped in a spider's web. Throughout the story, the fly has the option to kill or save the spider's victims, who are trapped in the web awaiting their inevitable demise.</p>
+        <p>The story parallels the work of a judge (the fly) who has lost their sense of morality and an attorney (the spider, referred to as the Counselor) who believes he holds the one true notion of good and evil.</p>
+
+        <details class="script">
+          <summary>Read the script: “Web of Judgment”</summary>
+          <dl class="cast">
+            <dt>Fly</dt><dd>Weak, raspy, middle-aged male voice</dd>
+            <dt>Void</dt><dd>Childlike voice, clear pronunciation, curious</dd>
+            <dt>Jury</dt><dd>Multiple voices speaking in turns, annoying but clever sounding, almost never lose their cool</dd>
+            <dt>Counselor</dt><dd>Deep, imposing adult male voice</dd>
+          </dl>
+          <div class="page">
+            <p class="scene">Opening Sequence</p>
+            <p class="act">A POV shot of a dizzy individual who walks in a dimly lit room.</p>
+            <p class="act">This part will serve to briefly showcase the game-world from top to bottom, making emphasis on the location of each of the eight layers, without revealing too many details about them.</p>
+            <p class="act">As this happens, words are displayed on screen, aligned to the center.</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Long ago, a lady stood trial</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Why? What did she do?</span></p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Because of her…many people had to die</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Why? Did she hurt them?</span></p>
+            <p class="act">(camera focus on web of violence)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">She was taught to love them</span></p>
+            <p class="act">(camera focus on web of lust)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Was she angry at them?</span></p>
+            <p class="act">(camera focus on web of wrath)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">She spoke ill of them many times, but only to herself</span></p>
+            <p class="act">(camera focus on web of heresy)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Did she…eat them?</span></p>
+            <p class="act">(camera focus on web of gluttony)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Not them, their lies</span></p>
+            <p class="act">(camera focus on web of fraud)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Then, why did they die?</span></p>
+            <p class="act">(begin slow pan across web of treachery, towards the hole in the box)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">I don’t know myself…</span><span class="br">I could never find the reason</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Lady Justice wears a blindfold</span></p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">All I remember is how they begged…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">how I begged…</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">But the blindfold covers her ears too</span></p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Please, they said…</span><span class="br">Please…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Please…order in the court…</span></p>
+            <p class="act">(hole has been reached)</p>
+            <p class="act">PLAY HAMMER SOUND EFFECT</p>
+            <p class="act">BLACK SCREEN</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">No matter how hard they plead</span><span class="br">We shall denounce their every misdeed</span><span class="br">My word echoes in your stead</span><span class="br">Justice be served</span></p>
+            <p class="pause">(pause)</p>
+            <p class="act">TITLE SCREEN</p>
+            <p class="scene">Tutorial - Charge of Violence</p>
+            <p class="act">LEVEL LOADS WITHOUT SPIDER AND BUGS - DISABLE ALL PLAYER INPUT</p>
+            <p class="act">BLACK SCREEN - BLINKING BLEARILY</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">…</span><span class="br">…Fly?</span><span class="br">…Fly!</span></p>
+            <p class="act">STOP BLINKING</p>
+            <p class="act">ENABLE ALL PLAYER INPUT - DISPLAY HAMMER CURSOR AND DIRECTIONAL CIRCLE</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">I was worried there…can you walk?</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">As you’re well aware, the (W) clause allows moving forward</span><span class="br">Though, subarticle (SHIFT) helps too if you’re in a rush</span></p>
+            <p class="act">AS THE PLAYER WALKS, PLAY THE FOLLOWING VOICE LINES</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">May I ask, what brings you here of all places?</span><span class="br">Did you have any farewell words for anyone?</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Sigh, whatever it is, try to keep it down</span><span class="br">You know he’s not the biggest fan of…interventions</span></p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Oh, but is it not his duty to oversee the trials?</span><span class="br">As if their fate had not been sealed already…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Your honor, could it be that you are…in denial?</span></p>
+            <p class="act">ONE OF THE STRINGS BREAKS - THE SOUND ALERTS THE SPIDER SPAWN</p>
+            <p class="act">SPIDER, MAKE IT FOLLOW THE PLAYER BUT NOT ATTACK YET</p>
+            <p class="act">AMBIENT MUSIC TEMPO GOES UP</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Oh, no…I told you to be quiet!</span></p>
+            <p class="act">CAMERA BEGINS TO ZOOM OUT ON THE LEVEL</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">And so it begins, the natural selection</span><span class="br">To die in praxis or live in rejection</span></p>
+            <p class="act">SPIDER ATTACKS PLAYER</p>
+            <p class="act">SUDDEN BLACK SCREEN</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>First Charge</p><p>VIOLENCE</p><p>‘Court is in session’</p><p>Behold, the One Web of Judgment!</p><p>The Counselor presents his objection.</p></div>
+            <p class="act">RELOAD AREA WITH BUGS, SPIDER CANNOT SEE THE PLAYER, ONLY PATROLS</p>
+            <p class="act">ENABLE ALL PLAYER INPUT</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">I think we lost him…</span></p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Oh, but soon he’ll get caught</span><span class="br">The threads are thin, but so are his thoughts</span></p>
+            <p class="act">WAIT UNTIL THE PLAYER IS IN FRONT OF A BUG</p>
+            <p class="act">DISABLE PLAYER INPUT</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">This must be one of The Counselor’s prey, first on the death row…</span></p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Here lies a bringer of carnage and death</span><span class="br">The culprit must not take another breath!</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">That is…what the rule dictates. I’m sorry, Fly.</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Your honor, you must make haste!</span><span class="br">Call forth the (Q) clause…and terminate this human waste!</span></p>
+            <p class="act">DISPLAY Q ICON</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Sigh, let’s get this over with…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">By unanimous decision and beyond reasonable doubt, the accused before us shall…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Wait!</span><span class="br">The (R) ordinance seems applicable too</span></p>
+            <p class="act">DISPLAY R ICON</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Maybe we could…postpone the trial?</span></p>
+            <p class="act">ENABLE ALL PLAYER INPUT</p>
+            <p class="act">WAIT FOR PLAYER TO KILL/SPARE A BUG</p>
+            <p class="act">SPIDER CAN NOW SEE AND ATTACK THE PLAYER</p>
+            <p class="act">EXECUTE FIRST KILL/FIRST SPARE EVENTS</p>
+            <p class="act cond">FOR THE FIRST BASIC BUG THAT IS SPARED</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">The Counselor watches with disdain</span><span class="br">Your trespassing provokes nothing but pain</span></p>
+            <p class="act cond">FOR THE FIRST BASIC BUG THAT IS KILLED</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Your honor, we do not mean to pry</span><span class="br">But was it really your call to send them to die?</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Didn’t they just say the exact opposite?</span></p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Oh, what’s this? An air of superiority?</span><span class="br">Or perhaps, negligence in morality…</span></p>
+            <p class="act cond">FOR THE FIRST TIME THE SPIDER KILLS A BUG FOLLOWER</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Dear Lord…Don’t look back…it’s no use</span></p>
+            <p class="act cond">FOR THE FIRST TIME THE PLAYER IS IN FRONT OF SAFE AREA</p>
+            <p class="act">DISABLE ALL PLAYER INPUT - DISABLE ALL SPIDER STATES</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Well, I'll be damned…A Writ of Protection right before our eyes</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Fly, do you realize what this means?</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">The frailness in the threads…The void in the prosecution…Those were your words</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">The One Web of Judgment…Could it be that it’s…tearing itself apart? Or rather…it was always one big stretch</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Then…the (E) clause…is a legal vacuum!</span></p>
+            <p class="act">ENABLE ALL PLAYER INPUT - ENABLE ALL SPIDER STATES</p>
+            <p class="act cond">FOR THE FIRST TIME THE PLAYER PLACES BUGS IN THE SAFE AREA…</p>
+            <p class="act">BUG(S) ENTERS SAFE AREA ANIMATION</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">These people…they can still be saved!</span><span class="br">Heavens above, how the mighty fall…</span></p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Oh, but his fate was set in stone</span><span class="br">Impossible…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">The counselor was wrong?</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 1 - Charge of Lust</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Second Charge</p><p>Lust</p><p>‘Head over heels’</p><p>A lonely one with love she clenched</p><p>The deranged outburst of a vile wench</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Mantodea Burmeister…They reek of pheromones</span><span class="br">We might have to get our hands dirty, Fly</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">…please don’t take that the wrong way!</span></p>
+            <p class="act cond">FOR THE FIRST SPECIAL BUG THAT IS KILLED…</p>
+            <p class="act">DROP POWER-UP</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">JURY</p>
+            <p class="dial"><span class="br">Even after death, their crimes pollute this world</span><span class="br">What’s left of the corpse is only to be hurled</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">I don’t think that’s entirely true, Fly</span><span class="br">The (R) clause can also help us ‘repurpose it’ …for lack of a better word</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 2 - Charge of Wrath</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Third Charge</p><p>Wrath</p><p>‘Spreading the dis-ease’</p><p>He who fired the first shot!</p><p>He who aimed at the man but murdered the thought!</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Culicidae Meigen…There’s no use in trying to reason with them</span><span class="br">Rage is the only language they’ll understand</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">…not for a lack of trying</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 3 - Charge of Greed</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Fourth Charge</p><p>Greed</p><p>‘There is a toll at the end of the tunnel’</p><p>Left to perish in winter times</p><p>Avarice corrodes ingenious minds</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Lampyridae Rafinesque…That explains a lot</span><span class="br">Not even light to spare…</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 4 - Charge of Heresy</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Fifth Charge</p><p>Heresy</p><p>‘Do not scream his last name in vain’</p><p>Defamation is a double-edged sword</p><p>The people take your claims for what they’re worth</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Gryllidae Laicharting…</span><span class="br">As lousy as they might be, they’re our best shot at derailing The Counselor</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 5 - Charge of Gluttony</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Sixth Charge</p><p>Gluttony</p><p>‘The food isn’t going anywhere’</p><p>Man-made desires are the devil’s spawn</p><p>Indulge in pleasures and neglect your own</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Ixodoidea Leach…as insatiable as they are unstable</span><span class="br">We better act quick…before they do</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Level 6 - Charge of Fraud</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Seventh Charge</p><p>Fraud</p><p>‘Eyes where I can see them’</p><p>To trade a truth for a lie</p><p>The actors turn a blind eye</p></div>
+            <p class="act">LOAD LEVEL WITH ALL BUGS AND FULLY CAPABLE SPIDER - ALL PREVIOUSLY MENTIONED CONDITIONS ALSO APPLY TO THIS STAGE</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Lepidoptera Linnaeus…They’re not fooling anyone but themselves</span></p>
+            <p class="act">WAIT 10 SECONDS BEFORE THE NEXT VOICE LINE</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">This is the last charge, Fly</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">I’m eager to see…where the scales turn in the end</span></p>
+            <p class="act">WAIT UNTIL ALL BUGS HAVE BEEN KILLED/PLACED IN SAFE AREA</p>
+            <p class="act">WEB BREAKS</p>
+            <p class="act">START UPGRADE SEQUENCE</p>
+            <p class="scene">Boss Fight - Charge of Treachery</p>
+            <p class="act">PLAYER FALLS TO THE FINAL LAYER - DO NOT ACTIVATE THE SPIDER YET</p>
+            <p class="act">PERSPECTIVE REMAINS TOP VIEW - LET THE PLAYER EXPLORE UNTIL THE FOLLOWING VOICE LINES ARE FINISHED</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">An eighth charge? How strange…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">The Web feels…surprisingly sturdy…but there are no culprits</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Where is this attached to?</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">As always, you ask the wrong questions…your honor</span></p>
+            <p class="act">PERSPECTIVE GRADUALLY SWITCHES TO 2D AS WE SEE THE SPIDER EMERGE FROM THE DARK BOX</p>
+            <p class="pause">(pause)</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">What can I say?</span><span class="br">You did it, you dismantled my case…</span><span class="br">You have torn through every tie-in, every knot, every fractal of unlikely coincidence…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">You saw those criminals through the lens of justice, whether cruel or compassionate.</span><span class="br">And for that I applaud you.</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">But Lady Justice wears a blindfold…and so do you…</span></p>
+            <p class="pause">(pause)</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">The Web of Judgment spreads across frail and volatile memories. It was meant to fall apart.</span><span class="br">Yet, regardless of how the world views these animals, their fate is tied to a final irrefutable statement.</span><span class="br">My Holy Word!</span></p>
+            <p class="act">SPIDER SUMMONS COCOONS</p>
+            <p class="act">DISPLAY TITLE CARD (EVANGELION STYLE) - PLAY HAMMER SOUND EFFECT</p>
+            <div class="card"><p>Final Charge</p><p>Treachery</p><p>‘To deliberately sentence’</p></div>
+            <p class="act">PHASE 1 - ATTACKS ONLY BUGS AND COCOONS</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">To accuse, to defend, such weak, malleable notions, evoked by those devoid of reassurance…</span></p>
+            <p class="act">PHASE 2 - STARTS TARGETING THE PLAYER DIRECTLY - STRAIGHT UP MELEE</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">Objection, your honor! The witnesses interfere with due process!</span></p>
+            <p class="act">PHASE 3 - STARTS THROWING GOOEY WEB - TRAPS THE SPIDER</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">Objection, your honor! The argument stands on unfair ground!</span></p>
+            <p class="act">PHASE 4 - WEAKENED SPIDER - PERSISTS</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">Objection…your honor…</span></p>
+            <p class="act">WAIT UNTIL THE FINAL LEG BREAKS</p>
+            <p class="cue">COUNSELOR</p>
+            <p class="dial"><span class="br">Objection…</span></p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">Overruled!</span></p>
+            <p class="act">PART OF THE WEB BREAKS-SPIDER FALLS TO THE FIRE</p>
+            <p class="act">EXECUTE ENDINGS</p>
+            <p class="act cond">IF SUFFICIENT BUGS HAVE BEEN SAVED…</p>
+            <p class="act">FLY GETS SAVED BY RESCUED BUGS - SOULS LEAVE THROUGH THE WINDOW</p>
+            <p class="act cond">ELSE…</p>
+            <p class="act">FLY BURNS WITH THE SPIDER - SOULS LEAVE THROUGH THE WINDOW</p>
+            <p class="scene">Upgrade Choice Conversation</p>
+            <p class="scene">Level closing statement</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">And so, the charges of Violence dissipate in the name of Safekeeping. Well done, Fly!</span><span class="br">And so, the charges of Lust dissipate in the name of Devotion. Well done, Fly!</span><span class="br">And so, the charges of Greed dissipate in the name of Treasure. Well done, Fly!</span><span class="br">And so, the charges of Wrath dissipate in the name of Indignation. Well done, Fly!</span><span class="br">And so, the charges of Gluttony dissipate in the name of Dependence. Well done, Fly!</span><span class="br">And so, the charges of Heresy dissipate in the name of Discourse. Well done, Fly!</span><span class="br">And so, the charges of Fraud dissipate in the name of Pity. Well done, Fly!</span></p>
+            <p class="scene">Flame boosters</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Has the Jury reached a verdict?</span></p>
+            <p class="act">(up to 8 flames appear on screen to feed the fire below)</p>
+            <p class="scene">Question</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Has the Jury reached a verdict?</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Your case is frail</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Your case stands and so do you</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Your case stands strong and so do you</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Your case stands strongest and so do you.</span></p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Now speak, what is your justice?</span></p>
+            <p class="act cond">IF ABLE TO UPGRADE…</p>
+            <p class="cue">VOID</p>
+            <p class="dial"><span class="br">Now speak, what is your justice?</span></p>
+            <p class="scene">Options</p>
+            <p class="act">Agility (Legs):</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">By reviewing my ethics, I am quick to discern.</span></p>
+            <p class="act">Weight (wings):</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">By sparing my foes, I put weight off my shoulders.</span></p>
+            <p class="act">Perception (head):</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">By doubting my prejudice, I broaden my perspective.</span></p>
+            <p class="act">Strength (hands):</p>
+            <p class="cue">FLY</p>
+            <p class="dial"><span class="br">By acting by my words, I expedite the trials.</span></p>
+          </div>
+        </details>
+
+        <h5 class="rolehead">Voice acting</h5>
+        <p>This project was intended to feature voice actors for every character. Here is the letter I sent to the actor voicing the protagonist, describing their role in the story.</p>
+
+        <details class="script">
+          <summary>Read the letter</summary>
+          <div class="prose letter">
+          <p>Hi, Mr. Lewis!</p>
+          <p>My name is Franco Montoya, and I’m a game design student.</p>
+          <p>For the past few months my classmates and I have been developing a game that we’re really proud of and we would love to have you as the voice of one of our characters. This is just a small class project for our portfolio, but we decided to go the extra mile because we believe it would really benefit from believable characterization.</p>
+          <h5 class="rolehead">First, a small synopsis:</h5>
+          <p>The game is called Web Of Judgment and it tells the story of <strong>a fly that has ventured into a Spider’s web</strong> to answer an internal calling.</p>
+          <p>What’s special about this fly is that it’s not really a fly, but <strong>a judge having a weird out-of-body experience</strong>. <strong>This judge feels like a useless piece of the legal system</strong> that simply reiterates the jury’s verdict, abides by unfair laws and calls it a day, sending hundreds of innocents to die due to misunderstandings or popular demand.</p>
+          <p>The judge also feels a <strong>profound admiration for lawyers</strong>, because he believes they take an active role in questioning the legal system, seeking the truth and enforcing true justice.</p>
+          <p>The dream will help the judge realize that he is not just a pawn, but a person with a unique moral compass.</p>
+          <p>In the dream, there is a Spider (representing the figure of the lawyer) that has <strong>constructed a huge Web, where all of his prey are trapped in husks, but these prey are all allegedly guilty of a crime</strong> - Think of it as a person uncovering a huge conspiracy and connecting pictures and newspaper articles with tape.</p>
+          <p>The fly will then feel an internal call to destroy the husks, be it by freeing the bugs from the web or killing them on the spot, as a representation of taking justice into his own hands, confronting the figure of the ‘unquestionable lawyer’ and ending his own habit of self-deprecation.</p>
+          <h5 class="rolehead">Your character:</h5>
+          <p>You will be the <strong>Fly</strong>, the game’s main character. You are a middle-aged man, who is fed up with himself. Your voice sounds raspy and tired. You believe you have no real sense of morality and only abide by the wishes of others. You are always fearful and miserable. Your character doesn't really speak much during the story but the words you do say must convey your personality quite effectively.</p>
+          <p><strong>The words highlighted in green are your voice lines</strong> - We would really appreciate it if you could <strong>record them in separate audio files and give each a number in order</strong>, but if you are not able to, we will gladly take care of it. I will leave some notes below on how these would play out in the story but <strong>feel free to add your personal flair</strong>.</p>
+          <p class="vo"><mark>Long ago, a lady stood trial</mark></p>
+          <p class="vo"><mark>Because of her…many people had to die</mark></p>
+          <p class="vo"><mark>She was taught to love them</mark></p>
+          <p class="vo"><mark>She spoke ill of them many times, but only to herself</mark></p>
+          <p class="vo"><mark>Not them, their lies</mark></p>
+          <p class="vo"><mark>I don’t know myself…I could never find the reason</mark></p>
+          <p class="vo"><mark>All I remember is… how they begged…how I begged…</mark></p>
+          <p class="vo"><mark>Please, they said…</mark></p>
+          <p class="vo"><mark>Please…</mark></p>
+          <p class="vo"><mark>Please…order in the court…</mark></p>
+          <p class="note">(These lines will be part of an introductory cutscene, you are reflecting on the meaning of justice, and how cruel it is to you. You feel irrelevant and helpless. In the last few lines you remember your own internal cries for help as you gave people the death penalty - you let the jury and the popular vote make the choice for you.)</p>
+          <p class="vo"><mark>Overruled!</mark></p>
+          <p class="note">(This line needs to shift the tone a bit, this is the last word that is spoken before you beat the final boss - it comes as a response to the Spider saying ‘objection!’ - While you still sound like a tired middle-aged man, you have found your resolve and learned to value yourself as a person capable of knowing good and evil)</p>
+          </div>
+        </details>
+      </div>
+
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="specialties" class="view" aria-labelledby="specialties-h">
+      <h2 id="specialties-h">My Specialties</h2>
+
+      <div class="sub">
+        <h3>Descriptive Naming</h3>
+        <p>I make sure you can judge books by their cover if need be!</p>
+        <p>I turned the signature cowboy exclamation (Yeehaw!) into an Ohio-based Space Program dedicated to capture alien cows! (See <a href="#upcoming">upcoming projects</a> for more information.)</p>
+        <p class="acronym"><b>Y</b>oungstown <b>E</b>xtraction of <b>E</b>xtraterrestrial <b>H</b>erds for the <b>A</b>merican <b>W</b>ay of life</p>
+      </div>
+
+      <div class="sub">
+        <h3>Wordplay</h3>
+        <div class="hud">
+          <p class="meet">Meet the</p>
+          <p class="full"><b>H</b>earing <b>A</b>id for <b>R</b>econnaissance <b>E</b>xploits</p>
+          <p class="name">Harepin</p>
+          <p class="short">for short!</p>
+        </div>
+        <p>Uzagin the rabbit hero's AI companion who lives inside a high-tech hairpin.</p>
+        <figure class="art">
+          <div class="frame">
+            <img src="images/img-44fab23f.png" alt="Pixel art of Harepin, a rabbit-eared character with a glowing triangular hairpin" onerror="this.parentNode.parentNode.classList.add('empty');this.remove()">
+            <span class="ph">Harepin art goes here.</span>
+          </div>
+          <figcaption>Art by my good friend Daniel Martin. Find more on <a href="https://epanadiplosis.itch.io/" target="_blank" rel="noopener">his itch.io page</a>.</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <h3>Versatile Dialogue</h3>
+        <p>I'm great at writing various types of characters, ranging from:</p>
+
+        <p class="tag">Robots who are fed up with humanity</p>
+        <div class="page">
+          <p class="cue">ROBOT</p>
+          <p class="dial wide">One day, hon, you will learn that humans can never be trusted. To them, us machines ain’t nothin’ but means to an end. And once they’ve reached that end, they’ll throw you out like they mean it.</p>
+        </div>
+
+        <p class="tag">A spider final boss who thinks they're a lawyer and hates judges</p>
+        <div class="page">
+          <p class="cue">SPIDER</p>
+          <p class="dial wide">
+            <span class="br">What can I say? You did it, you dismantled my case…</span>
+            <span class="br">You have torn through every tie-in, every knot, every fractal of unlikely coincidence…</span>
+            <span class="br">You saw those criminals through the lens of justice, whether cruel or compassionate.</span>
+            <span class="br">And for that I applaud you.</span>
+            <span class="br">But Lady Justice wears a blindfold…and so do you…</span>
+            <span class="br">The Web of Judgment spreads across frail and volatile memories. It was meant to fall apart.</span>
+            <span class="br">Yet, regardless of how the world views these animals, their fate is tied to a final irrefutable statement.</span>
+            <span class="br">My Holy Word!</span>
+          </p>
+        </div>
+
+        <p class="tag">A family of 3 made of a cockroach, a retro gamer and his octogenarian mother</p>
+        <div class="page">
+          <p class="cue">GUY</p>
+          <p class="dial">The GameGuy Advance, now this is one helluva machine! …and the side triggers don’t work…! FFFFFF....</p>
+          <p class="cue">MA</p>
+          <p class="dial">Uckfield?</p>
+          <p class="cue">MA</p>
+          <p class="dial">Guy! Is Uckfield even a word?</p>
+          <p class="cue">GUY</p>
+          <p class="dial">I don’t care about your damn Sunday crossword, Ma!</p>
+          <p class="cue">COCKROACH</p>
+          <p class="dial">Hm, I might need to fix each trigger separately…he better thank me…in advance…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1 -->
+    <section id="philosophy" class="view" aria-labelledby="philosophy-h">
+      <h2 id="philosophy-h">My Design Philosophy</h2>
+
+      <div class="sub">
+        <h3>How I approach narrative design: I turn desires into logic</h3>
+        <p>I start by paying attention to the type of project I'm working on and ask what it needs to exist as a game.</p>
+
+        <p class="tag">Quick example</p>
+        <div class="page lift" role="img" aria-label="Screenplay: John Programming asks for an incremental game, John Production asks for a game to teach typewriting, John Design asks for a story about climbing the highest mountain.">
+          <p class="scene">INT. PROJECT KICKOFF - DAY</p>
+          <p class="cue">JOHN PROGRAMMING</p>
+          <p class="dial">An incremental game.</p>
+          <p class="cue">JOHN PRODUCTION</p>
+          <p class="dial">A game to teach typewriting.</p>
+          <p class="cue">JOHN DESIGN</p>
+          <p class="dial">A story about climbing the highest mountain.</p>
+        </div>
+
+        <!-- the web: each chip has data-pt = question number + bullet number -->
+        <div class="web" id="web">
+          <h4><span>1.</span> Why would a player deliberately choose to play an incremental game?</h4>
+          <p class="chip" data-pt="11">Engage with a recurring interaction</p>
+          <p class="chip" data-pt="12">Rewarding exponential feedback</p>
+
+          <h4><span>2.</span> How can a game teach someone to typewrite?</h4>
+          <p class="chip" data-pt="21">Agile changes of hand positions</p>
+          <p class="chip" data-pt="22">Repetition</p>
+
+          <h4><span>3.</span> Why would someone engage with a story about climbing the highest mountain?</h4>
+          <p class="chip" data-pt="31">A message of perseverance</p>
+          <p class="chip" data-pt="32">Thrilling moments of high risk</p>
+        </div>
+        <p class="sr">Connections between the answers: engaging with a recurring interaction connects to repetition, and repetition connects to a message of perseverance. Agile changes of hand positions connect to thrilling moments of high risk. Rewarding exponential feedback connects to repetition.</p>
+
+        <svg class="bigarrow" viewBox="0 0 120 150" aria-hidden="true"><path d="M42 0h36v78h32L60 150 10 78h32z" fill="#89B3B3" stroke="#0A1230" stroke-width="4" stroke-linejoin="round"/></svg>
+
+        <div class="concept">
+          <p>A typewriting game where you move fingers across a keyboard to climb a seemingly never-ending mountain.</p>
+          <p>You must have 4 keys pressed at the same time while bracing for dear life with the mouse.</p>
+          <p>You may perform leaps by lifting all four fingers and landing on a random 4-key combination, at the risk of losing all progress if the four keys are not pressed correctly and at the same time.</p>
+          <p>As you climb the mountain, obstacles turn from birds and falling rocks to UFOs and Angels.</p>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>My approach to writing: Amateur Method Acting</h3>
+        <p>Having established a context and logical pillars, I think about the voices who will react to that fabricated reality.</p>
+
+        <ul class="steps">
+          <li><b>Who are they?</b><span>Character sheets</span></li>
+          <li><b>How would they speak?</b><span>Languages, mannerisms</span></li>
+          <li><b>Why would they speak?</b><span>Would they be able to find a reason or means to voice their concerns at a certain moment in time? Do they even have a voice to begin with?</span></li>
+        </ul>
+
+        <p>Once that's done, I start putting things into words, preferably in an Excel spreadsheet with details on each phrase.</p>
+        <p>Then, I proofread (constantly and out loud)!</p>
+
+        <div class="aside">
+          <p>The phrases “Where am I?” and “What is this place?”, often voiced one after the other, put me off at times. That is not to say I have not encountered many creative works worth endless praise that include such a pair. It's just that I've never heard a real person say those things whenever they're lost. But then again, maybe the game would benefit from its characters sounding artificially clueless at times (I'm looking at you, Mages from FFIX).</p>
+        </div>
+
+        <h4 style="margin-top:2rem">I listen!</h4>
+        <p>I make sure to communicate with my team at every step of the way! I keep asking:</p>
+        <ul class="asks">
+          <li>“Is this easy to read? Should it be easy to read?”</li>
+          <li>“Are you able to empathize with this voice?”</li>
+          <li>“Do we have the resources to let this voice speak in-game?”</li>
+        </ul>
+
+        <h4 style="margin-top:2rem">I often get ideas from music lyrics too!</h4>
+        <div class="lyric">
+          <img src="images/img-c6ccea8b.jpg" alt="Cover of the album How to Clean Everything by Propagandhi" width="120" height="120">
+          <div>
+            <p>“Word acrobatics performed with both harness and net”</p>
+            <p><cite>Anti-Manifesto, Propagandhi (1993)</cite></p>
+            <p>One of the most clever ways I've seen to call out performative punk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFLUENCES -->
+    <section id="influences" class="view" aria-labelledby="influences-h">
+      <h2 id="influences-h">My Influences</h2>
+<div class="infs">
+        <article class="inf">
+          <img class="cover" src="images/img-afbe8a85.jpg" alt="Xenogears cover art" width="110" height="110">
+          <div>
+            <h3 class="inf-title">Xenogears <span class="yr">(1998)</span></h3>
+            <p class="inf-tag">The greatest story halfway told (we don't talk about disc 2)</p>
+            <p>It was the first game to try and, in my humble opinion, succeed to comment on religion in a nuanced yet respectful manner, showing the effects of embracing a doctrine through the lens of either personal faith or a thirst for societal control.</p>
+          </div>
+        </article>
+        <article class="inf">
+          <img class="cover" src="images/img-4bd7d843.jpg" alt="Nier Automata cover art" width="110" height="132">
+          <div>
+            <h3 class="inf-title">Nier Automata <span class="yr">(2017)</span></h3>
+            <p class="inf-tag">Weaponized UI</p>
+            <p>In a game about androids, it only makes sense to make an upgrade system based on technical upgrades and chips, right? And of course, if you remove the life chip, it's game over! It's just brilliant!</p>
+          </div>
+        </article>
+        <article class="inf">
+          <img class="cover" src="images/img-1ad0f2b0.jpg" alt="Persona 4 Golden cover art" width="110" height="165">
+          <div>
+            <h3 class="inf-title">Persona 4 Golden <span class="yr">(2012)</span></h3>
+            <p class="inf-tag">Reaching out to the truth from all angles</p>
+            <p>A masterclass in showcasing character arcs through more than just dialogue and cohesively integrating them around a theme. Dungeon designs have a unique personality centered around each character's struggles to face the dark truths they refuse to admit about themselves.</p>
+          </div>
+        </article>
+        <article class="inf">
+          <img class="cover" src="images/img-606bf3b0.jpg" alt="Metal Gear Solid cover art" width="110" height="110">
+          <div>
+            <h3 class="inf-title">Metal Gear Solid <span class="yr">(1998)</span></h3>
+            <p class="inf-tag">True software optimization</p>
+            <p>Only Nintendo and Hideo Kojima's Psycho Mantis boss fight have proven to take full advantage of the hardware they're given, beyond mere graphical or processing limitations.</p>
+          </div>
+        </article>
+        <article class="inf">
+          <img class="cover" src="images/img-a1f880fe.jpg" alt="Dark Souls cover art" width="110" height="140">
+          <div>
+            <h3 class="inf-title">Dark Souls <span class="yr">(2011)</span></h3>
+            <p class="inf-tag">The easiest game there is and I will die by this statement</p>
+            <p>Narrative in the Souls trilogy is often criticized for the overly cryptic way in which it is presented, but then again, in a game where the player is a nobody who suddenly showed up in Lordran, who in their right mind would deliberately approach them to explain “how things work ’round these parts”? It's a straightforward experience, where dodging and rolling to survive are at the core, and where it makes sense to know nothing else.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- UPCOMING (your text points here with "see upcoming projects") -->
+    <section id="upcoming" class="view" aria-labelledby="upcoming-h">
+      <h2 id="upcoming-h">Upcoming projects</h2>
+
+      <div class="sub">
+        <h3>Houston, That's Bullsh*t</h3>
+        <img class="banner" src="images/img-63c27236.jpg" alt="Houston, That's Bullsh*t title logo: metallic western lettering circled by a red ring over a blue planet in space" width="1152" height="648">
+        <p>This is the most ambitious project I have been a part of so far, and it is aiming for a full Steam release in mid-to-late 2027!</p>
+        <p>UFOs have abducted every cow from American soil, initiating a grim period of national starvation known as The Cattle Crisis… but revenge is best served medium rare in this first-person, story-rich extraction shooter!</p>
+        <p>Space Cowboy Butch Roswell has been tasked with searching the galaxy for the elusive Bull$hit, an alien specimen with DNA near identical to an Earthly cow's. Join Roswell on his travels as he learns more about the aftermath of the Cattle Crisis and the organization that set the space exploration initiative in motion.</p>
+        <figure class="figure">
+          <img src="images/img-82d45751.jpg" alt="Promo art: Butch Roswell, a space cowboy in a hat and star-spangled scarf, in front of Earth. The text reads Play as Butch Roswell, America's only hope." width="1125" height="633">
+        </figure>
+
+        <h4 class="roles">My Roles</h4>
+        <h5 class="rolehead">Narrative Designer &amp; Game Writer</h5>
+        <p>I have crafted a story format that can please both gamers who are in for a rewarding gameplay loop and those who are eager to immerse themselves in a linear narrative about patriotism, fellowship and second chances.</p>
+        <p>Our protagonist is a fully developed character whose role is to help the supporting cast grow through his example of dedication and perseverance. Rather than following a conventional three-act structure, the story leans toward a slice-of-life approach: it moves forward through the completion of meat delivery milestones that make up Butch Roswell's job of capturing cows.</p>
+        <p>Through optional character interactions and slideshow-style cinematics, the player will learn how the Cattle Crisis shattered the American household and how citizens, from butchers to army veterans, are making ends meet.</p>
+        <p>I have also compiled a spreadsheet with over 500 voiced lines. Beyond that, this is as much as I can reveal for now, but I can't wait for this project to go gold!</p>
+
+        <img class="studio-logo" src="images/img-f90f2224.png" alt="Mala Notisia Studios logo: a small red devil holding an envelope beside the studio name" width="561" height="277">
+        <p class="tag">For more information, visit the whole team's pages</p>
+        <ul class="linklist">
+          <li><a href="https://mala-notisia-studios.itch.io/" target="_blank" rel="noopener">Mala Notisia Studios on itch.io</a></li>
+          <li><a href="https://www.linkedin.com/company/mala-notisia-studios/" target="_blank" rel="noopener">Mala Notisia Studios on LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/malanotisiastudios/" target="_blank" rel="noopener">Mala Notisia Studios on Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="view" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>You can reach me here:</p>
+      <ul class="linklist">
+        <li><b>Email</b><a href="mailto:francomontoyavasquez@gmail.com">francomontoyavasquez@gmail.com</a></li>
+        <li><b>itch.io</b><a href="https://francomv2407.itch.io/" target="_blank" rel="noopener">francomv2407.itch.io</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/franco-montoya-v%C3%A1squez-16a1b9248/" target="_blank" rel="noopener">Franco Montoya Vásquez</a></li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Franco Montoya Vásquez, Narrative Designer &amp; Game Writer.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var views = Array.prototype.slice.call(document.querySelectorAll('section.view'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('header.top nav a[href^="#"]'));
+  if(!views.length) return;
+  var ids = views.map(function(v){ return v.id; });
+  var baseTitle = document.title;
+
+  function show(id, fromLoad){
+    if(ids.indexOf(id) < 0) id = ids[0];
+    views.forEach(function(v){ v.classList.toggle('active', v.id === id); });
+    links.forEach(function(a){
+      if(a.getAttribute('href') === '#'+id) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    var h = document.getElementById(id).querySelector('h2');
+    document.title = (id === ids[0] || !h) ? baseTitle : h.textContent + ' | ' + baseTitle;
+    window.scrollTo({top:0, behavior:'instant'});
+    window.dispatchEvent(new CustomEvent('viewshown', {detail:id}));
+  }
+  function route(){ show(decodeURIComponent(location.hash.slice(1)), true); }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+<script>
+(function(){
+  var web = document.getElementById('web');
+  if(!web) return;
+  var NS = 'http://www.w3.org/2000/svg';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var shown = false;
+
+  // Connections, always drawn left to right: 1.1 > 2.2, 2.2 > 3.1, 2.1 > 3.2, 1.2 > 2.2
+  var links = [['11','22'],['22','31'],['21','32'],['12','22']];
+
+  function chip(id){ return web.querySelector('[data-pt="'+id+'"]'); }
+
+  function draw(){
+    var old = web.querySelector('svg.lines');
+    if(old) old.remove();
+    var svg = document.createElementNS(NS,'svg');
+    svg.setAttribute('class','lines');
+    svg.setAttribute('aria-hidden','true');
+    web.appendChild(svg);
+
+    var box = web.getBoundingClientRect();
+    var stacked = Math.abs(chip('11').getBoundingClientRect().left - chip('21').getBoundingClientRect().left) < 20;
+
+    links.forEach(function(pair, n){
+      var a = chip(pair[0]).getBoundingClientRect();
+      var b = chip(pair[1]).getBoundingClientRect();
+      var x1, x2, d;
+      var y1 = a.top + a.height/2 - box.top;
+      var y2 = b.top + b.height/2 - box.top;
+      if(!stacked){
+        x1 = a.right - box.left; x2 = b.left - box.left;
+        var dx = (x2 - x1) * 0.55;
+        d = 'M'+x1+' '+y1+' C'+(x1+dx)+' '+y1+' '+(x2-dx)+' '+y2+' '+x2+' '+y2;
+      } else {
+        x1 = a.left - box.left; x2 = b.left - box.left;
+        var bulge = Math.min(64, 22 + Math.abs(y2-y1)*0.1 + n*6);
+        d = 'M'+x1+' '+y1+' C'+(x1-bulge)+' '+y1+' '+(x2-bulge)+' '+y2+' '+x2+' '+y2;
+      }
+      var p = document.createElementNS(NS,'path');
+      p.setAttribute('d', d);
+      svg.appendChild(p);
+      [[x1,y1],[x2,y2]].forEach(function(pt){
+        var c = document.createElementNS(NS,'circle');
+        c.setAttribute('cx',pt[0]); c.setAttribute('cy',pt[1]); c.setAttribute('r',6);
+        svg.appendChild(c);
+      });
+      if(!reduce && !shown){
+        var len = p.getTotalLength();
+        p.style.strokeDasharray = len;
+        p.style.strokeDashoffset = len;
+        p.getBoundingClientRect();
+        p.style.transition = 'stroke-dashoffset .9s ease '+(n*0.35)+'s';
+        web._pending = web._pending || [];
+        web._pending.push(p);
+      }
+    });
+  }
+
+  function reveal(){
+    shown = true;
+    (web._pending || []).forEach(function(p){ p.style.strokeDashoffset = 0; });
+    web._pending = [];
+  }
+
+  draw();
+  if(reduce || !('IntersectionObserver' in window)){ shown = true; draw(); }
+  else {
+    new IntersectionObserver(function(entries, obs){
+      if(entries[0].isIntersecting){ reveal(); obs.disconnect(); }
+    }, {threshold:.5}).observe(web);
+  }
+
+  window.addEventListener('viewshown', function(e){
+    if(e.detail !== 'philosophy') return;
+    shown = reduce; web._pending = []; draw();
+    if(!reduce) requestAnimationFrame(function(){ requestAnimationFrame(reveal); });
+  });
+
+  var t;
+  function redraw(){ clearTimeout(t); t = setTimeout(function(){ shown = true; draw(); }, 120); }
+  window.addEventListener('resize', redraw);
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(redraw); }
+})();
+</script>
+</body>
+</html>
