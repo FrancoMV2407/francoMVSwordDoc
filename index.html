@@ -259,6 +259,15 @@
     .aside.news.hasimg .qpic{padding:.8rem}
     .aside.news.hasimg .qpic img{max-height:170px}
   }
+  .traits li.has-pic.right{grid-template-columns:1fr 120px}
+  .traits li.has-pic.right .pic{order:2}
+  .pic .frame.light{background:#C9D2EC}
+  .drugname{display:block;height:46px;width:auto;margin:0 0 .45rem}
+  @media (max-width:520px){.traits li.has-pic.right{grid-template-columns:1fr 92px}}
+  .traits li.has-shot{display:flex;flex-direction:column;gap:.9rem}
+  .traits .shot{margin:0}
+  .traits .shot img{display:block;width:100%;height:auto;border-radius:.9rem;border:2px solid var(--edge)}
+  .traits .shot figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
   .trio + p{margin-top:1.3rem}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
@@ -378,16 +387,10 @@
         <p><a href="https://francomv2407.itch.io/final-form" target="_blank" rel="noopener">Play Final Form on itch.io</a></p>
         <p class="credit">All art in Final Form is by my good friend Daniel Martin. Find more on <a href="https://epanadiplosis.itch.io/" target="_blank" rel="noopener">his itch.io page</a>.</p>
 
-        <div class="shots">
-          <figure>
-            <img src="images/img-bb46a551.jpg" alt="Screenshot: Uzagin the rabbit hero standing in the city while Harepin says it's crook season" width="1200" height="677">
-            <figcaption>Exploring the city with Harepin.</figcaption>
-          </figure>
-          <figure>
-            <img src="images/img-a3746103.jpg" alt="Screenshot: grid combat against a giant snail boss holding a stop sign" width="1200" height="669">
-            <figcaption>Grid combat: jumping between spaces to dodge attacks.</figcaption>
-          </figure>
-        </div>
+        <figure class="figure">
+          <img src="images/img-bb46a551.jpg" alt="Screenshot: Uzagin the rabbit hero standing in the city while Harepin says it's crook season" width="1200" height="677">
+          <figcaption>Exploring the city with Harepin.</figcaption>
+        </figure>
 
         <h4 class="roles">My Roles</h4>
         <h5 class="rolehead">Narrative &amp; Combat Designer</h5>
@@ -395,9 +398,9 @@
         <p>This creative choice ended up shaping several aspects of the gameplay and worldbuilding:</p>
         <ul class="traits">
           <li class="has-pic"><figure class="pic"><div class="frame"><img src="images/img-fb28fbf8.png" alt="Portrait of Uzagin the rabbit hero in a red hood and scarf"></div><figcaption>Uzagin the rabbit hero</figcaption></figure><div><b>The hero's origin story:</b> A hero who gained the ability to jump to extreme heights at the cost of losing all other forms of mobility.</div></li>
-          <li><b>The plot:</b> A drug that gives people extraordinary abilities at the cost of hindering one of their key bodily functions.</li>
-          <li><b>The villains:</b> Other victims of the drug, who are blind to its downsides.</li>
-          <li><b>The combat system:</b> Involves jumping between spaces of a grid to avoid enemy attacks.</li>
+          <li class="has-pic right"><figure class="pic"><div class="frame light"><img src="images/img-ef1d22c0.png" alt="Pixel art of the AnthroDrive drug: a teal USB stick shaped like a vial, with a DNA strand coming out of its cap"></div></figure><div><img class="drugname" src="images/img-957d42f7.png" alt="AnthroDrive"><b>The plot:</b> A drug that gives people extraordinary abilities at the cost of hindering one of their key bodily functions.</div></li>
+          <li class="has-pic"><figure class="pic"><div class="frame light"><img src="images/img-dba6090f.png" alt="Illustration of a giant green snail boss with bloodshot eyes on stalks, holding a stop sign in one hand and crushing a bottle in the other"></div><figcaption>The snail boss</figcaption></figure><div><b>The villains:</b> Other victims of the drug, who are blind to its downsides.</div></li>
+          <li class="has-shot"><div><b>The combat system:</b> Involves jumping between spaces of a grid to avoid enemy attacks.</div><figure class="shot"><img src="images/img-a3746103.jpg" alt="Screenshot: grid combat against a giant snail boss holding a stop sign" width="1200" height="669"><figcaption>Grid combat: jumping between spaces to dodge attacks.</figcaption></figure></li>
         </ul>
         <div class="aside news hasimg">
           <figure class="qpic"><img src="images/img-33f24fe4.png" alt="The Quaker, a mole in a hat and scarf, holding a spiked flail"></figure>

@@ -260,6 +260,15 @@
     .aside.news.hasimg .qpic{padding:.8rem}
     .aside.news.hasimg .qpic img{max-height:170px}
   }
+  .traits li.has-pic.right{grid-template-columns:1fr 120px}
+  .traits li.has-pic.right .pic{order:2}
+  .pic .frame.light{background:#C9D2EC}
+  .drugname{display:block;height:46px;width:auto;margin:0 0 .45rem}
+  @media (max-width:520px){.traits li.has-pic.right{grid-template-columns:1fr 92px}}
+  .traits li.has-shot{display:flex;flex-direction:column;gap:.9rem}
+  .traits .shot{margin:0}
+  .traits .shot img{display:block;width:100%;height:auto;border-radius:.9rem;border:2px solid var(--edge)}
+  .traits .shot figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
   .trio + p{margin-top:1.3rem}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
@@ -379,16 +388,10 @@
         <p><a href="https://francomv2407.itch.io/final-form" target="_blank" rel="noopener">Juega Final Form en itch.io</a></p>
         <p class="credit">Todo el arte de Final Form es de mi gran amigo Daniel Martin. Encuentra más en <a href="https://epanadiplosis.itch.io/" target="_blank" rel="noopener">su página de itch.io</a>.</p>
 
-        <div class="shots">
-          <figure>
-            <img src="images/img-bb46a551.jpg" alt="Captura de pantalla: Uzagin, el conejo héroe, parado en la ciudad mientras Harepin dice que es temporada de delincuentes" width="1200" height="677">
-            <figcaption>Explorando la ciudad con Harepin.</figcaption>
-          </figure>
-          <figure>
-            <img src="images/img-a3746103.jpg" alt="Captura de pantalla: combate en cuadrícula contra un jefe caracol gigante que sostiene una señal de alto" width="1200" height="669">
-            <figcaption>Combate en cuadrícula: saltar entre casillas para esquivar ataques.</figcaption>
-          </figure>
-        </div>
+        <figure class="figure">
+          <img src="images/img-bb46a551.jpg" alt="Captura de pantalla: Uzagin, el conejo héroe, parado en la ciudad mientras Harepin dice que es temporada de delincuentes" width="1200" height="677">
+          <figcaption>Explorando la ciudad con Harepin.</figcaption>
+        </figure>
 
         <h4 class="roles">Mis roles</h4>
         <h5 class="rolehead">Diseñador Narrativo y de Combate</h5>
@@ -396,9 +399,9 @@
         <p>Esta decisión creativa terminó dando forma a varios aspectos de la jugabilidad y la construcción del mundo:</p>
         <ul class="traits">
           <li class="has-pic"><figure class="pic"><div class="frame"><img src="images/img-fb28fbf8.png" alt="Retrato de Uzagin, el conejo héroe, con capucha y bufanda rojas"></div><figcaption>Uzagin, el conejo héroe</figcaption></figure><div><b>El origen del héroe:</b> Un héroe que obtuvo la capacidad de saltar a alturas extremas a costa de perder cualquier otra forma de movilidad.</div></li>
-          <li><b>La trama:</b> Una droga que da a las personas habilidades extraordinarias a costa de afectar una de sus funciones corporales clave.</li>
-          <li><b>Los villanos:</b> Otras víctimas de la droga, que no ven sus desventajas.</li>
-          <li><b>El sistema de combate:</b> Consiste en saltar entre las casillas de una cuadrícula para evitar los ataques enemigos.</li>
+          <li class="has-pic right"><figure class="pic"><div class="frame light"><img src="images/img-ef1d22c0.png" alt="Pixel art de la droga AnthroDrive: una memoria USB turquesa con forma de frasco, de cuya tapa sale una cadena de ADN"></div></figure><div><img class="drugname" src="images/img-957d42f7.png" alt="AnthroDrive"><b>La trama:</b> Una droga que da a las personas habilidades extraordinarias a costa de afectar una de sus funciones corporales clave.</div></li>
+          <li class="has-pic"><figure class="pic"><div class="frame light"><img src="images/img-dba6090f.png" alt="Ilustración de un caracol gigante verde, jefe final, con ojos inyectados en sangre en tentáculos, que sostiene una señal de alto en una mano y aplasta una botella con la otra"></div><figcaption>El jefe caracol</figcaption></figure><div><b>Los villanos:</b> Otras víctimas de la droga, que no ven sus desventajas.</div></li>
+          <li class="has-shot"><div><b>El sistema de combate:</b> Consiste en saltar entre las casillas de una cuadrícula para evitar los ataques enemigos.</div><figure class="shot"><img src="images/img-a3746103.jpg" alt="Captura de pantalla: combate en cuadrícula contra un jefe caracol gigante que sostiene una señal de alto" width="1200" height="669"><figcaption>Combate en cuadrícula: saltar entre casillas para esquivar ataques.</figcaption></figure></li>
         </ul>
         <div class="aside news hasimg">
           <figure class="qpic"><img src="images/img-33f24fe4.png" alt="The Quaker, un topo con sombrero y bufanda que sostiene un mayal con púas"></figure>
