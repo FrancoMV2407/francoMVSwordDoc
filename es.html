@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pirata-one/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/creepster/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lilita-one/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/marcellus/400.css">
 <style>
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
@@ -31,7 +32,7 @@
     --head:#89B3B3;        /* headings, a softened version of the Harepin teal */
     --accent:#A9B8DA;      /* links */
     --shadow:#1B2C6B;
-    --display:"Inter Site","Inter",system-ui,"Segoe UI",sans-serif;
+    --display:"Marcellus","Inter Site","Inter",Georgia,serif;
     --body:"DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
     --script:"Courier Prime","Courier New",Courier,monospace;
     --tech:"Orbitron Variable","Orbitron","Trebuchet MS",system-ui,sans-serif;
@@ -325,6 +326,10 @@
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
   }
+  /* Marcellus has a single weight: avoid faux bold */
+  .brand,nav a,h1,h2,h3,h4,h5,.role,.tag,.steps b,h5.rolehead,details.script summary,.cast dt,.inf-tag,.linklist b,.lyric cite{font-weight:400}
+  h1{letter-spacing:.01em}
+  nav a{font-size:1.1rem}
 </style>
 </head>
 <body>
