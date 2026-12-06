@@ -114,9 +114,6 @@
   /* previous works */
   h4.roles{font-size:1.4rem;color:var(--head);margin:2.2rem 0 .2rem;padding-top:1.1rem;border-top:1px solid var(--line)}
   h5.rolehead{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.3;margin:1.3rem 0 .5rem;color:var(--accent)}
-  .traits{list-style:none;margin:1rem 0 1.4rem;padding:0;max-width:680px}
-  .traits li{padding:.7rem 0;border-top:1px solid var(--line)}
-  .traits li:last-child{border-bottom:1px solid var(--line)}
   .traits b{font-weight:700}
   .figure{margin:1.2rem 0;max-width:720px}
   .figure.small{max-width:420px}
@@ -243,6 +240,25 @@
     .web h4:first-of-type{margin-top:0}
     .dial,.dial.wide{padding:0 2%}
     nav a{margin-left:0;margin-right:1.1rem}
+  }
+  /* Final Form: trait bubbles and portraits beside their text */
+  .traits{list-style:none;margin:1.2rem 0 1.6rem;padding:0;max-width:680px;display:flex;flex-direction:column;gap:.8rem}
+  .traits li{padding:.95rem 1.25rem;background:var(--panel);border:1px solid var(--edge);border-radius:1.5rem;line-height:1.55}
+  .traits li.has-pic{display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center}
+  .pic{margin:0}
+  .pic .frame{aspect-ratio:1/1;background:var(--bg);border:2px solid var(--edge);border-radius:1rem;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .pic img{max-width:92%;max-height:92%;object-fit:contain}
+  .pic figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem;text-align:center;line-height:1.25}
+  .aside.news.hasimg{display:grid;grid-template-columns:170px 1fr;align-items:stretch}
+  .aside.news.hasimg .qpic{margin:0;background:#C9D2EC;display:flex;align-items:center;justify-content:center;padding:.6rem}
+  .aside.news.hasimg .qpic img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+  .qtext{min-width:0}
+  .qtext>p{margin:0;padding:1.1rem 1.3rem}
+  @media (max-width:520px){
+    .traits li.has-pic{grid-template-columns:92px 1fr;gap:.8rem}
+    .aside.news.hasimg{grid-template-columns:1fr}
+    .aside.news.hasimg .qpic{padding:.8rem}
+    .aside.news.hasimg .qpic img{max-height:170px}
   }
   .trio + p{margin-top:1.3rem}
   /* top bar: label-safe links, chip layout on small screens */
@@ -379,22 +395,14 @@
         <p>Dado el poco tiempo que teníamos para terminar este proyecto y habiéndonos propuesto usar personajes de pixel art, pensé que ahorraríamos recursos si hacía que el protagonista solo pudiera moverse saltando (una animación de dos cuadros).</p>
         <p>Esta decisión creativa terminó dando forma a varios aspectos de la jugabilidad y la construcción del mundo:</p>
         <ul class="traits">
-          <li><b>El origen del héroe:</b> Un héroe que obtuvo la capacidad de saltar a alturas extremas a costa de perder cualquier otra forma de movilidad.</li>
+          <li class="has-pic"><figure class="pic"><div class="frame"><img src="images/img-fb28fbf8.png" alt="Retrato de Uzagin, el conejo héroe, con capucha y bufanda rojas"></div><figcaption>Uzagin, el conejo héroe</figcaption></figure><div><b>El origen del héroe:</b> Un héroe que obtuvo la capacidad de saltar a alturas extremas a costa de perder cualquier otra forma de movilidad.</div></li>
           <li><b>La trama:</b> Una droga que da a las personas habilidades extraordinarias a costa de afectar una de sus funciones corporales clave.</li>
           <li><b>Los villanos:</b> Otras víctimas de la droga, que no ven sus desventajas.</li>
           <li><b>El sistema de combate:</b> Consiste en saltar entre las casillas de una cuadrícula para evitar los ataques enemigos.</li>
         </ul>
-        <div class="faceoff">
-          <figure>
-            <div class="frame"><img src="images/img-fb28fbf8.png" alt="Retrato de Uzagin, el conejo héroe, con capucha y bufanda rojas"></div>
-            <figcaption>Uzagin, el conejo héroe</figcaption>
-          </figure>
-          <figure>
-            <div class="frame light"><img src="images/img-33f24fe4.png" alt="The Quaker, un topo con sombrero y bufanda que sostiene un mayal con púas"></div>
-            <figcaption>The Quaker</figcaption>
-          </figure>
-        </div>
-        <div class="aside news">
+        <div class="aside news hasimg">
+          <figure class="qpic"><img src="images/img-33f24fe4.png" alt="The Quaker, un topo con sombrero y bufanda que sostiene un mayal con púas"></figure>
+          <div class="qtext">
           <div class="lower-third">
             <span class="lt-flag">Última hora</span>
             <div class="lt-body">
@@ -403,6 +411,7 @@
             </div>
           </div>
           <p>Mi personaje favorito de este juego y archienemigo jurado del protagonista, Uzagin, el conejo héroe. Es un periodista al estilo de J. Jonah Jameson, con poderes de topo, que desprecia a Uzagin y cava huecos por toda la ciudad para incriminarlo. (¿Qué otro animal vive bajo tierra aparte del topo? ¡Un conejo! Es el planteamiento perfecto.)</p>
+          </div>
         </div>
       </div>
 
