@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bangers/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pirata-one/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/creepster/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/luckiest-guy/400.css">
 <style>
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
@@ -293,6 +294,16 @@
   .lyric.story{margin:1.4rem 0 1.4rem}
   .lyric.story p{text-align:left;hyphens:manual}
   .trio + p{margin-top:1.3rem}
+  /* console battle simulator */
+  h4.proj.mon{font-family:"Luckiest Guy","Lilita One","Impact","Arial Narrow Bold",sans-serif;font-weight:400;font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.1;color:#FFCB05;letter-spacing:.04em;-webkit-text-stroke:.1em #3D5ACF;paint-order:stroke fill;text-shadow:0 .07em 0 #1F2E78;margin:0 0 1.4rem}
+  h4.proj.mon .subt{-webkit-text-stroke:0;text-shadow:none;paint-order:normal;letter-spacing:0}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:880px;align-items:start;margin:1rem 0 1.4rem}
+  .gallery figure{margin:0}
+  .gallery figure.span{grid-column:1/-1;max-width:760px}
+  .gallery figure.span.wide{max-width:900px}
+  .gallery img{display:block;width:100%;height:auto;border-radius:6px;border:2px solid var(--edge)}
+  .gallery figcaption{font-size:.95rem;color:var(--muted);margin-top:.5rem}
+  @media (max-width:620px){.gallery{grid-template-columns:1fr}}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
   @media (max-width:820px){
@@ -440,6 +451,32 @@
             <p>Es un periodista al estilo de J. Jonah Jameson, con poderes de topo, que desprecia a Uzagin y cava huecos por toda la ciudad para incriminarlo.</p>
             <p>¿Qué otro animal vive bajo tierra aparte del topo? ¡Un conejo! Es el planteamiento perfecto.</p>
           </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj mon">Una aventura de texto de captura de monstruos, todos los derechos reservados</h4>
+        <p>Durante mi primer año como estudiante de Diseño de Videojuegos, nos encargaron programar un simple simulador de batallas Pokémon de piedra, papel o tijera en la consola de Visual Studio. Pero para alguien cuyo primer trabajo soñado fue ser Maestro Pokémon, no iba a dejar pasar esa oportunidad sin honrar el material original lo mejor que pudiera.</p>
+        <p>Mi entregable pasó de ser una simple batalla PVE entre Charmander y Pikachu a una aventura roguelike con modo historia y un elenco de más de 10 Pokémon de las generaciones 1 a 6.</p>
+        <p>Algunas de las mecánicas que adapté a formato de texto fueron las Megaevoluciones (una vez por partida), la captura de Pokémon, las habilidades, los movimientos, las ventajas y desventajas de tipo, y los cambios de tipo y estadísticas que traen las Megaevoluciones.</p>
+        <p>También agregué un modo PVP donde los jugadores arman sus propios equipos de seis con todo el elenco.</p>
+        <p>Como el juego usa propiedad intelectual de Nintendo, no puedo distribuirlo. Sin embargo, con gusto se lo muestro a quien me lo pida, así que si te interesa, <a href="#contact">escríbeme</a>.</p>
+        <div class="gallery">
+          <figure class="span"><a href="images/img-2eb6ac11.png" target="_blank" rel="noopener"><img src="images/img-2eb6ac11.png" alt="Pantalla de consola: selección de modo de juego entre PVP y una aventura por Victory Road" width="1238" height="670"></a><figcaption>Elección de modo de juego: PVP, o una aventura por Victory Road.</figcaption></figure>
+        </div>
+        <h5 class="rolehead">Modo historia roguelike</h5>
+        <div class="gallery">
+          <figure><a href="images/img-49032d2f.png" target="_blank" rel="noopener"><img src="images/img-49032d2f.png" alt="Pantalla de consola: lista de Pokémon para elegir como inicial, con sus tipos" width="847" height="892"></a><figcaption>Cada partida empieza eligiendo un inicial.</figcaption></figure>
+          <figure><a href="images/img-f1cffeb2.png" target="_blank" rel="noopener"><img src="images/img-f1cffeb2.png" alt="Pantalla de consola: un Charmander enemigo ataca y el jugador megaevoluciona a su Ampharos" width="852" height="1243"></a><figcaption>En plena batalla, el jugador megaevoluciona, algo que solo puede hacer una vez por partida.</figcaption></figure>
+          <figure class="span"><a href="images/img-6f688134.png" target="_blank" rel="noopener"><img src="images/img-6f688134.png" alt="Texto de consola: los rugidos se acercan y una criatura dracónica aparece sobre ti" width="1064" height="251"></a><figcaption>La narración introduce cada encuentro con un Pokémon salvaje.</figcaption></figure>
+          <figure class="span"><a href="images/img-61e4ec44.png" target="_blank" rel="noopener"><img src="images/img-61e4ec44.png" alt="Pantalla de consola: el menú de ataques con cuatro movimientos, sus tipos, poder y PP" width="1167" height="777"></a><figcaption>Cada movimiento tiene un tipo, un poder y PP limitados.</figcaption></figure>
+          <figure><a href="images/img-b46d598a.png" target="_blank" rel="noopener"><img src="images/img-b46d598a.png" alt="Pantalla de consola: el jugador lanza una Ultra Ball y captura al Charmander salvaje" width="753" height="801"></a><figcaption>Al capturar un Pokémon salvaje, este se une a tu equipo.</figcaption></figure>
+          <figure class="span"><a href="images/img-63013553.png" target="_blank" rel="noopener"><img src="images/img-63013553.png" alt="Pantalla de consola: el Profesor Caesar explica los comandos de batalla" width="1498" height="1029"></a><figcaption>El Profesor Caesar enseña los comandos antes de comenzar la aventura.</figcaption></figure>
+          <figure class="span wide"><a href="images/img-a518013b.png" target="_blank" rel="noopener"><img src="images/img-a518013b.png" alt="Pantalla de consola: lista de los efectos especiales de cada Megaevolución, en distintos colores" width="1755" height="1193"></a><figcaption>Cada Megaevolución trae su propio efecto sobre las ventajas de tipo y las estadísticas.</figcaption></figure>
+        </div>
+        <h5 class="rolehead">Modo PVP</h5>
+        <div class="gallery">
+          <figure><a href="images/img-4ffa9292.png" target="_blank" rel="noopener"><img src="images/img-4ffa9292.png" alt="Pantalla de consola: el Jugador 1 elige un equipo de seis entre el elenco" width="1032" height="997"></a><figcaption>En PVP, cada jugador arma un equipo de seis.</figcaption></figure>
         </div>
       </div>
 

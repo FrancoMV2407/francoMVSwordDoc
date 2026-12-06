@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bangers/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pirata-one/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/creepster/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/luckiest-guy/400.css">
 <style>
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
@@ -292,6 +293,16 @@
   .lyric.story{margin:1.4rem 0 1.4rem}
   .lyric.story p{text-align:left;hyphens:manual}
   .trio + p{margin-top:1.3rem}
+  /* console battle simulator */
+  h4.proj.mon{font-family:"Luckiest Guy","Lilita One","Impact","Arial Narrow Bold",sans-serif;font-weight:400;font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.1;color:#FFCB05;letter-spacing:.04em;-webkit-text-stroke:.1em #3D5ACF;paint-order:stroke fill;text-shadow:0 .07em 0 #1F2E78;margin:0 0 1.4rem}
+  h4.proj.mon .subt{-webkit-text-stroke:0;text-shadow:none;paint-order:normal;letter-spacing:0}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:880px;align-items:start;margin:1rem 0 1.4rem}
+  .gallery figure{margin:0}
+  .gallery figure.span{grid-column:1/-1;max-width:760px}
+  .gallery figure.span.wide{max-width:900px}
+  .gallery img{display:block;width:100%;height:auto;border-radius:6px;border:2px solid var(--edge)}
+  .gallery figcaption{font-size:.95rem;color:var(--muted);margin-top:.5rem}
+  @media (max-width:620px){.gallery{grid-template-columns:1fr}}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
   @media (max-width:820px){
@@ -439,6 +450,32 @@
             <p>He's a J. Jonah Jameson-style journalist with mole powers who despises Uzagin and digs holes around the city to frame him as a criminal.</p>
             <p>What other animal lives underground other than a mole? A rabbit! It's the perfect setup.</p>
           </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h4 class="proj mon">A monster catching text adventure, all rights reserved</h4>
+        <p>During my first year as a Game Design student, we were tasked with coding a simple rock-paper-scissors Pokémon battle simulator in the Visual Studio console. But as someone whose first dream job was becoming a Pokémon Master, I wasn’t about to let that opportunity slide without honoring the source material to the best of my ability.</p>
+        <p>My deliverable grew from a simple PVE battle between Charmander and Pikachu into a roguelike story-mode adventure with a roster of over 10 Pokémon from generations 1 to 6.</p>
+        <p>Some of the mechanics I adapted into text format were Mega Evolutions (once per run), catching Pokémon, abilities, moves, type matchups, and the type and stat changes that come with Mega Evolution.</p>
+        <p>I also added a PVP mode where players build their own teams of six from the full roster.</p>
+        <p>Since the game uses Nintendo’s intellectual property, I’m not able to distribute it. However, I’m happy to showcase it to anyone on request, so feel free to <a href="#contact">reach out to me</a> if you’re interested!</p>
+        <div class="gallery">
+          <figure class="span"><a href="images/img-2eb6ac11.png" target="_blank" rel="noopener"><img src="images/img-2eb6ac11.png" alt="Console screen: game mode selection between PVP and an adventure through Victory Road" width="1238" height="670"></a><figcaption>Picking a game mode: PVP, or an adventure through Victory Road.</figcaption></figure>
+        </div>
+        <h5 class="rolehead">Roguelike story mode</h5>
+        <div class="gallery">
+          <figure><a href="images/img-49032d2f.png" target="_blank" rel="noopener"><img src="images/img-49032d2f.png" alt="Console screen: a list of Pokémon to choose from as a starter, with their types" width="847" height="892"></a><figcaption>Every run starts by choosing a starter.</figcaption></figure>
+          <figure><a href="images/img-f1cffeb2.png" target="_blank" rel="noopener"><img src="images/img-f1cffeb2.png" alt="Console screen: an enemy Charmander attacks, and the player Mega Evolves their Ampharos" width="852" height="1243"></a><figcaption>Mid-battle, the player Mega Evolves, which can only happen once per run.</figcaption></figure>
+          <figure class="span"><a href="images/img-6f688134.png" target="_blank" rel="noopener"><img src="images/img-6f688134.png" alt="Console text: the roaring sounds get closer, and a draconic creature appears above you" width="1064" height="251"></a><figcaption>Narration sets up each wild encounter.</figcaption></figure>
+          <figure class="span"><a href="images/img-61e4ec44.png" target="_blank" rel="noopener"><img src="images/img-61e4ec44.png" alt="Console screen: the attack menu with four moves, their types, power and PP" width="1167" height="777"></a><figcaption>Every move has a type, power and limited PP.</figcaption></figure>
+          <figure><a href="images/img-b46d598a.png" target="_blank" rel="noopener"><img src="images/img-b46d598a.png" alt="Console screen: the player throws an Ultra Ball and catches the wild Charmander" width="753" height="801"></a><figcaption>Catching a wild Pokémon adds it to your team.</figcaption></figure>
+          <figure class="span"><a href="images/img-63013553.png" target="_blank" rel="noopener"><img src="images/img-63013553.png" alt="Console screen: Professor Caesar explains the battle commands" width="1498" height="1029"></a><figcaption>Professor Caesar teaches the commands before the adventure begins.</figcaption></figure>
+          <figure class="span wide"><a href="images/img-a518013b.png" target="_blank" rel="noopener"><img src="images/img-a518013b.png" alt="Console screen: a list of the special effects each Mega Evolution gives, in different colors" width="1755" height="1193"></a><figcaption>Each Mega Evolution comes with its own effect on type matchups and stats.</figcaption></figure>
+        </div>
+        <h5 class="rolehead">PVP mode</h5>
+        <div class="gallery">
+          <figure><a href="images/img-4ffa9292.png" target="_blank" rel="noopener"><img src="images/img-4ffa9292.png" alt="Console screen: Player 1 picks a team of six from the roster" width="1032" height="997"></a><figcaption>In PVP, each player builds a team of six.</figcaption></figure>
         </div>
       </div>
 
