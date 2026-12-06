@@ -12,6 +12,10 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/orbitron/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/michroma/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anton/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ma-shan-zheng/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bangers/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pirata-one/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/creepster/400.css">
 <style>
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
@@ -269,6 +273,20 @@
   .traits .shot{margin:0}
   .traits .shot img{display:block;width:100%;height:auto;border-radius:.9rem;border:2px solid var(--edge)}
   .traits .shot figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
+  /* writing samples: each title gets the voice of its genre */
+  h4.proj.kungfu,h4.proj.raimi,h4.proj.pirate,h4.proj.creep{line-height:1.1;margin-bottom:1rem}
+  h4.proj.kungfu{font-family:"Ma Shan Zheng","STKaiti","Kaiti SC",serif;font-weight:400;font-size:clamp(2.1rem,5.4vw,3.1rem);color:#E0C27A;letter-spacing:.04em}
+  h4.proj.raimi{font-family:"Bangers","Impact","Arial Narrow Bold",sans-serif;font-weight:400;font-size:clamp(2rem,5.2vw,3rem);color:#E4857C;letter-spacing:.06em;text-shadow:3px 3px 0 #1F2E78}
+  h4.proj.pirate{font-family:"Pirata One","UnifrakturCook","Old English Text MT",serif;font-weight:400;font-size:clamp(2.2rem,5.6vw,3.2rem);color:#DCC59B;letter-spacing:.02em;text-shadow:2px 2px 0 #3A2A18}
+  h4.proj.creep{font-family:"Creepster","Chiller","Impact",sans-serif;font-weight:400;font-size:clamp(2.1rem,5.4vw,3.1rem);color:#B99BD9;letter-spacing:.05em}
+  /* villain bubble with a taller portrait and a caption */
+  .traits li.has-pic.tall{grid-template-columns:150px 1fr;align-items:start;gap:1.2rem}
+  .traits li.has-pic.tall .frame{aspect-ratio:4/5}
+  .vcap,.vquote{text-align:left;hyphens:manual}
+  .vcap{display:block;margin-top:.7rem;color:var(--muted);font-size:.97rem}
+  .vquote{display:block;margin-top:.5rem;font-style:italic}
+  .vquote small{font-style:normal;color:var(--muted);font-size:.85rem}
+  @media (max-width:520px){.traits li.has-pic.tall{grid-template-columns:100px 1fr;gap:.8rem}}
   .trio + p{margin-top:1.3rem}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
@@ -400,7 +418,7 @@
         <ul class="traits">
           <li class="has-pic"><figure class="pic"><div class="frame"><img src="images/img-fb28fbf8.png" alt="Retrato de Uzagin, el conejo héroe, con capucha y bufanda rojas"></div><figcaption>Uzagin, el conejo héroe</figcaption></figure><div><b>El origen del héroe:</b> Un héroe que obtuvo la capacidad de saltar a alturas extremas a costa de perder cualquier otra forma de movilidad.</div></li>
           <li class="has-pic right"><figure class="pic"><div class="frame light"><img src="images/img-ef1d22c0.png" alt="Pixel art de la droga AnthroDrive: una memoria USB turquesa con forma de frasco, de cuya tapa sale una cadena de ADN"></div></figure><div><img class="drugname" src="images/img-957d42f7.png" alt="AnthroDrive"><b>La trama:</b> Una droga que da a las personas habilidades extraordinarias a costa de afectar una de sus funciones corporales clave.</div></li>
-          <li class="has-pic"><figure class="pic"><div class="frame light"><img src="images/img-dba6090f.png" alt="Ilustración de un caracol gigante verde, jefe final, con ojos inyectados en sangre en tentáculos, que sostiene una señal de alto en una mano y aplasta una botella con la otra"></div><figcaption>El jefe caracol</figcaption></figure><div><b>Los villanos:</b> Otras víctimas de la droga, que no ven sus desventajas.</div></li>
+          <li class="has-pic tall"><figure class="pic"><div class="frame light"><img src="images/img-7992a944.png" alt="Buddy Brawl, un culturista gris y enorme con cabeza de cabra, cuernos enroscados y barba, que ríe con los ojos cerrados, con pantalones de camuflaje y guantes sin dedos"></div></figure><div><b>Los villanos:</b> Otras víctimas de la droga, que no ven sus desventajas.<span class="vcap">El luchador profesional Larry Goodman se convirtió en el poderoso Buddy Brawl a costa de su control de la ira.</span><span class="vquote"><span lang="en">“Mess with a good man, and you'll meet the goat, man!”</span> <small>(su frase característica)</small></span></div></li>
           <li class="has-shot"><div><b>El sistema de combate:</b> Consiste en saltar entre las casillas de una cuadrícula para evitar los ataques enemigos.</div><figure class="shot"><img src="images/img-a3746103.jpg" alt="Captura de pantalla: combate en cuadrícula contra un jefe caracol gigante que sostiene una señal de alto" width="1200" height="669"><figcaption>Combate en cuadrícula: saltar entre casillas para esquivar ataques.</figcaption></figure></li>
         </ul>
         <div class="aside news hasimg">
@@ -425,7 +443,7 @@
       <h2 id="writing-h">Muestras de escritura</h2>
 
       <div class="sub">
-        <h4 class="proj">Muestra de adaptación cinematográfica</h4>
+        <h4 class="proj kungfu">Muestra de adaptación cinematográfica</h4>
         <p>Como ejercicio de clase, nos pidieron adaptar una película a un videojuego, y la película de mi equipo fue Crouching Tiger, Hidden Dragon.</p>
         <p>En lugar de simplemente replicar escenas de acción de kung-fu, tuve la idea de convertir el concepto en un juego de ritmo sobre actores que ensayan una adaptación teatral de Crouching Tiger, Hidden Dragon.</p>
         <p>Esta escena ocurre cuando Janet Young (quien interpreta a Jen Yu) conversa con Leonard Doyle (quien interpreta a Lo Dark Cloud) sobre sus estilos de actuación.</p>
@@ -546,7 +564,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Práctica de una sola toma</h4>
+        <h4 class="proj raimi">Práctica de una sola toma</h4>
         <p><em>Escribir a Spider-Man nunca sale mal; ¡solo asegúrate de que a él le salga todo mal!</em></p>
         <p>Este es otro ejercicio de clase, en el que teníamos 30 minutos para armar una adaptación de juego a nuestra elección. Elegí un juego de tácticas por turnos protagonizado por Spider-Man, con Scorpion, de Mac Gargan, como villano principal y el clásico intercambio de bromas entre ambos.</p>
 
@@ -599,7 +617,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Blackwater Rodeo</h4>
+        <h4 class="proj pirate">Blackwater Rodeo</h4>
         <p>Otro proyecto grupal, en el que debíamos crear una red de personajes y estructurar un relato al estilo del viaje del héroe.</p>
         <p>La nuestra fue una historia de vaqueros y piratas en busca de una misteriosa ballena que, en vez de agua, expulsaba petróleo. Quien la encontrara recibiría riqueza eterna.</p>
         <p>Mi contribución fue escribir un pequeño fragmento, en formato de novela, que describe los primeros actos del relato.</p>
@@ -660,7 +678,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Web of Judgment</h4>
+        <h4 class="proj creep">Web of Judgment</h4>
         <p>Un juego de terror inédito, desarrollado como proyecto de equipo con Mala Notisia Studios, sobre una mosca atrapada en la telaraña de una araña. A lo largo de la historia, la mosca puede elegir entre matar o salvar a las víctimas de la araña, que están atrapadas en la telaraña esperando su inevitable final.</p>
         <p>La historia establece un paralelo con el trabajo de un juez (la mosca) que ha perdido su sentido de la moral y de un abogado (la araña, a quien se llama el Counselor) que cree poseer la única noción verdadera del bien y del mal.</p>
 
@@ -1232,7 +1250,7 @@
           <div>
             <h3 class="inf-title">Xenogears <span class="yr">(1998)</span></h3>
             <p class="inf-tag">La mejor historia contada a medias (no hablemos del disco 2)</p>
-            <p>Fue el primer juego en intentar, y en mi humilde opinión lograr, comentar la religión de una manera matizada pero respetuosa, mostrando los efectos de abrazar una doctrina desde la fe personal o desde la sed de control social.</p>
+            <p>Fue el primer juego en intentar, y en mi humilde opinión lograr, abordar el tema de la religión de una manera matizada pero respetuosa, mostrando los efectos de abrazar una doctrina, ya sea desde la fe personal o desde la sed de control social.</p>
           </div>
         </article>
         <article class="inf">

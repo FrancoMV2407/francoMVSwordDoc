@@ -12,6 +12,10 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/orbitron/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/michroma/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anton/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ma-shan-zheng/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bangers/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pirata-one/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/creepster/400.css">
 <style>
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
@@ -268,6 +272,20 @@
   .traits .shot{margin:0}
   .traits .shot img{display:block;width:100%;height:auto;border-radius:.9rem;border:2px solid var(--edge)}
   .traits .shot figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
+  /* writing samples: each title gets the voice of its genre */
+  h4.proj.kungfu,h4.proj.raimi,h4.proj.pirate,h4.proj.creep{line-height:1.1;margin-bottom:1rem}
+  h4.proj.kungfu{font-family:"Ma Shan Zheng","STKaiti","Kaiti SC",serif;font-weight:400;font-size:clamp(2.1rem,5.4vw,3.1rem);color:#E0C27A;letter-spacing:.04em}
+  h4.proj.raimi{font-family:"Bangers","Impact","Arial Narrow Bold",sans-serif;font-weight:400;font-size:clamp(2rem,5.2vw,3rem);color:#E4857C;letter-spacing:.06em;text-shadow:3px 3px 0 #1F2E78}
+  h4.proj.pirate{font-family:"Pirata One","UnifrakturCook","Old English Text MT",serif;font-weight:400;font-size:clamp(2.2rem,5.6vw,3.2rem);color:#DCC59B;letter-spacing:.02em;text-shadow:2px 2px 0 #3A2A18}
+  h4.proj.creep{font-family:"Creepster","Chiller","Impact",sans-serif;font-weight:400;font-size:clamp(2.1rem,5.4vw,3.1rem);color:#B99BD9;letter-spacing:.05em}
+  /* villain bubble with a taller portrait and a caption */
+  .traits li.has-pic.tall{grid-template-columns:150px 1fr;align-items:start;gap:1.2rem}
+  .traits li.has-pic.tall .frame{aspect-ratio:4/5}
+  .vcap,.vquote{text-align:left;hyphens:manual}
+  .vcap{display:block;margin-top:.7rem;color:var(--muted);font-size:.97rem}
+  .vquote{display:block;margin-top:.5rem;font-style:italic}
+  .vquote small{font-style:normal;color:var(--muted);font-size:.85rem}
+  @media (max-width:520px){.traits li.has-pic.tall{grid-template-columns:100px 1fr;gap:.8rem}}
   .trio + p{margin-top:1.3rem}
   /* top bar: label-safe links, chip layout on small screens */
   nav a{white-space:nowrap}
@@ -399,7 +417,7 @@
         <ul class="traits">
           <li class="has-pic"><figure class="pic"><div class="frame"><img src="images/img-fb28fbf8.png" alt="Portrait of Uzagin the rabbit hero in a red hood and scarf"></div><figcaption>Uzagin the rabbit hero</figcaption></figure><div><b>The hero's origin story:</b> A hero who gained the ability to jump to extreme heights at the cost of losing all other forms of mobility.</div></li>
           <li class="has-pic right"><figure class="pic"><div class="frame light"><img src="images/img-ef1d22c0.png" alt="Pixel art of the AnthroDrive drug: a teal USB stick shaped like a vial, with a DNA strand coming out of its cap"></div></figure><div><img class="drugname" src="images/img-957d42f7.png" alt="AnthroDrive"><b>The plot:</b> A drug that gives people extraordinary abilities at the cost of hindering one of their key bodily functions.</div></li>
-          <li class="has-pic"><figure class="pic"><div class="frame light"><img src="images/img-dba6090f.png" alt="Illustration of a giant green snail boss with bloodshot eyes on stalks, holding a stop sign in one hand and crushing a bottle in the other"></div><figcaption>The snail boss</figcaption></figure><div><b>The villains:</b> Other victims of the drug, who are blind to its downsides.</div></li>
+          <li class="has-pic tall"><figure class="pic"><div class="frame light"><img src="images/img-7992a944.png" alt="Buddy Brawl, a hulking grey bodybuilder with a goat's head, curled horns and a beard, laughing with his eyes shut, in camouflage pants and fingerless gloves"></div></figure><div><b>The villains:</b> Other victims of the drug, who are blind to its downsides.<span class="vcap">Pro wrestler Larry Goodman became the mighty Buddy Brawl at the cost of his anger management skills.</span><span class="vquote">“Mess with a good man, and you'll meet the goat, man!” <small>(his catchphrase)</small></span></div></li>
           <li class="has-shot"><div><b>The combat system:</b> Involves jumping between spaces of a grid to avoid enemy attacks.</div><figure class="shot"><img src="images/img-a3746103.jpg" alt="Screenshot: grid combat against a giant snail boss holding a stop sign" width="1200" height="669"><figcaption>Grid combat: jumping between spaces to dodge attacks.</figcaption></figure></li>
         </ul>
         <div class="aside news hasimg">
@@ -424,7 +442,7 @@
       <h2 id="writing-h">Writing Samples</h2>
 
       <div class="sub">
-        <h4 class="proj">Movie Adaptation Sample</h4>
+        <h4 class="proj kungfu">Movie Adaptation Sample</h4>
         <p>As a class exercise, we were tasked to adapt a movie into a videogame, and my team's movie was Crouching Tiger, Hidden Dragon.</p>
         <p>Instead of simply replicating kung-fu action scenes, I had the idea to turn the concept into a rhythm game about actors rehearsing for a theatre play adaptation of Crouching Tiger, Hidden Dragon.</p>
         <p>This scene happens when Janet Young (playing Jen Yu) has a conversation with Leonard Doyle (playing Lo Dark Cloud) about their acting styles.</p>
@@ -545,7 +563,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">One-shot practice</h4>
+        <h4 class="proj raimi">One-shot practice</h4>
         <p><em>You can't go wrong with writing Spider-Man; just make sure it goes wrong for him!</em></p>
         <p>This is another class exercise, where we had 30 minutes to put together a game adaptation of our choice. I picked a turn-based tactics game starring Spider-Man, with Mac Gargan's Scorpion as the main villain and the classic banter between the two.</p>
 
@@ -598,7 +616,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Blackwater Rodeo</h4>
+        <h4 class="proj pirate">Blackwater Rodeo</h4>
         <p>Another group project, where we had to come up with a character network and structure a tale in the style of a hero's journey.</p>
         <p>Ours was a story of cowboys and pirates in search of a mysterious whale that spewed oil instead of water. Whoever found it was promised eternal wealth.</p>
         <p>My contribution was to write a small fragment, in novel format, describing the opening acts of the tale.</p>
@@ -659,7 +677,7 @@
       </div>
 
       <div class="sub">
-        <h4 class="proj">Web of Judgment</h4>
+        <h4 class="proj creep">Web of Judgment</h4>
         <p>An unreleased horror game, developed as a team project with Mala Notisia Studios, about a fly trapped in a spider's web. Throughout the story, the fly has the option to kill or save the spider's victims, who are trapped in the web awaiting their inevitable demise.</p>
         <p>The story parallels the work of a judge (the fly) who has lost their sense of morality and an attorney (the spider, referred to as the Counselor) who believes he holds the one true notion of good and evil.</p>
 
