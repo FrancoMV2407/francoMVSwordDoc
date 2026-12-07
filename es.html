@@ -1615,5 +1615,18 @@
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(redraw); }
 })();
 </script>
+<script>
+document.addEventListener('copy', function(e){
+  var sel = window.getSelection();
+  if(!sel || sel.isCollapsed || !sel.rangeCount || !e.clipboardData) return;
+  var box = document.createElement('div');
+  for(var i = 0; i < sel.rangeCount; i++) box.appendChild(sel.getRangeAt(i).cloneContents());
+  Array.prototype.forEach.call(box.querySelectorAll('script,style,img,button'), function(n){ n.remove(); });
+  Array.prototype.forEach.call(box.querySelectorAll('*'), function(n){ n.removeAttribute('style'); n.removeAttribute('class'); n.removeAttribute('id'); });
+  e.clipboardData.setData('text/html', box.innerHTML);
+  e.clipboardData.setData('text/plain', sel.toString());
+  e.preventDefault();
+});
+</script>
 </body>
 </html>
