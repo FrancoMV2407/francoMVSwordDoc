@@ -350,6 +350,18 @@
   html.js section.view.has-item > h2,html.js section.view.has-item > .cards{display:none}
   @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}
   h3 .h3sub{display:block;font-family:var(--body);font-weight:500;font-size:1.05rem;line-height:1.4;letter-spacing:0;color:var(--muted);margin-top:.45rem}
+  /* influence cards */
+  .cards.infcards{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:1.6rem}
+  .card.ic{display:flex;gap:1rem;align-items:center;padding:1.1rem 1.2rem}
+  .card.ic .thumb{width:72px;height:96px;object-fit:cover;object-position:center top;border-radius:4px;border:1px solid var(--edge);flex:none;box-sizing:border-box}
+  .card.ic .thumb.ph{display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--muted);font-family:var(--display);font-size:1rem;text-align:center}
+  .card.ic .ictext{min-width:0;text-align:left}
+  .card.ic .inf-tag{text-align:left;hyphens:manual}
+  .card.ic h3.inf-title{margin:0 0 .35rem;font-size:1.3rem;line-height:1.2}
+  .card.ic .inf-tag{margin:0;font-size:1rem;line-height:1.4;color:var(--muted);font-family:var(--body);font-weight:400}
+  .card.ic .go{margin-top:.7rem}
+  .item .inf{border:0!important;padding-top:.5rem}
+  .infs .item{max-width:none}
 </style>
 </head>
 <body>
@@ -1339,7 +1351,19 @@
     <!-- INFLUENCES -->
     <section id="influences" class="view" aria-labelledby="influences-h">
       <h2 id="influences-h">Mis influencias</h2>
+
+      <ul class="cards infcards">
+        <li><a class="card ic" href="#influences/xenogears"><img class="thumb" src="images/img-afbe8a85.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">Xenogears <span class="yr">(1998)</span></h3><p class="inf-tag">La mejor historia contada a medias (no hablemos del disco 2)</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/nier-automata"><img class="thumb" src="images/img-4bd7d843.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">NieR:Automata <span class="yr">(2017)</span></h3><p class="inf-tag">Una interfaz convertida en arma</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/persona-4-golden"><img class="thumb" src="images/img-1ad0f2b0.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">Persona 4 Golden <span class="yr">(2012)</span></h3><p class="inf-tag">Llegar a la verdad desde todos los ángulos</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/metal-gear-solid"><img class="thumb" src="images/img-606bf3b0.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">Metal Gear Solid <span class="yr">(1998)</span></h3><p class="inf-tag">Verdadera optimización de hardware</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/dark-souls"><img class="thumb" src="images/img-a1f880fe.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">Dark Souls <span class="yr">(2011)</span></h3><p class="inf-tag">El juego más fácil que existe y defenderé esta afirmación hasta la muerte</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/1000xresist"><img class="thumb" src="images/img-5b06243d.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">1000xResist <span class="yr">(2024)</span></h3><p class="inf-tag">El giro más inesperado que me han lanzado directo a la cara</p><span class="go">Leer más</span></div></a></li>
+        <li><a class="card ic" href="#influences/to-the-moon"><img class="thumb" src="images/img-f8083566.jpg" alt="" width="72" height="96"><div class="ictext"><h3 class="inf-title">To The Moon <span class="yr">(2011)</span></h3><p class="inf-tag">El estándar de oro de la escritura de personajes creíbles</p><span class="go">Leer más</span></div></a></li>
+      </ul>
 <div class="infs">
+        <div class="item" data-slug="xenogears" data-title="Xenogears">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
         <article class="inf">
           <img class="cover" src="images/img-afbe8a85.jpg" alt="Portada de Xenogears" width="110" height="110">
           <div>
@@ -1348,6 +1372,9 @@
             <p>Fue el primer juego en intentar, y en mi humilde opinión lograr, abordar el tema de la religión de una manera matizada pero respetuosa, mostrando los efectos de abrazar una doctrina, ya sea desde la fe personal o desde la sed de control social.</p>
           </div>
         </article>
+        </div>
+        <div class="item" data-slug="nier-automata" data-title="NieR:Automata">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
         <article class="inf">
           <img class="cover" src="images/img-4bd7d843.jpg" alt="Portada de NieR:Automata" width="110" height="132">
           <div>
@@ -1356,6 +1383,9 @@
             <p>En un juego sobre androides, solo tiene sentido que el sistema de mejoras se base en mejoras técnicas y chips, ¿verdad? Y claro, ¡si quitas el chip de vida, es game over! ¡Simplemente brillante!</p>
           </div>
         </article>
+        </div>
+        <div class="item" data-slug="persona-4-golden" data-title="Persona 4 Golden">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
         <article class="inf">
           <img class="cover" src="images/img-1ad0f2b0.jpg" alt="Portada de Persona 4 Golden" width="110" height="165">
           <div>
@@ -1364,6 +1394,9 @@
             <p>Una clase magistral para mostrar arcos de personaje con algo más que diálogo, integrándolos de forma cohesiva en torno a un tema. Los diseños de las mazmorras tienen una personalidad única, centrada en la lucha de cada personaje por enfrentar las verdades oscuras que se niegan a admitir sobre sí mismos.</p>
           </div>
         </article>
+        </div>
+        <div class="item" data-slug="metal-gear-solid" data-title="Metal Gear Solid">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
         <article class="inf">
           <img class="cover" src="images/img-606bf3b0.jpg" alt="Portada de Metal Gear Solid" width="110" height="110">
           <div>
@@ -1372,6 +1405,9 @@
             <p>Aparte de Nintendo, creo que solo la pelea contra el jefe Psycho Mantis de Hideo Kojima ha logrado realmente aprovechar al máximo el hardware a su disposición para transmitir una experiencia.</p>
           </div>
         </article>
+        </div>
+        <div class="item" data-slug="dark-souls" data-title="Dark Souls">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
         <article class="inf">
           <img class="cover" src="images/img-a1f880fe.jpg" alt="Portada de Dark Souls" width="110" height="140">
           <div>
@@ -1380,6 +1416,29 @@
             <p>La narrativa de la trilogía Souls suele criticarse por lo críptica que es su presentación, pero, pensándolo bien, en un juego donde el jugador es un don nadie que aparece de repente en Lordran, ¿quién en su sano juicio se le acercaría a propósito para explicarle “cómo funcionan las cosas por estos lares”? Es una experiencia directa, donde esquivar y rodar para sobrevivir es lo central, y donde tiene sentido no saber nada más.</p>
           </div>
         </article>
+        </div>
+        <div class="item" data-slug="1000xresist" data-title="1000xResist">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
+        <article class="inf">
+          <img class="cover" src="images/img-5b06243d.jpg" alt="Portada de 1000xResist" width="110" height="146">
+          <div>
+            <h3 class="inf-title">1000xResist <span class="yr">(2024)</span></h3>
+            <p class="inf-tag">El giro más inesperado que me han lanzado directo a la cara</p>
+            <p>Una de las historias más únicas con las que me he topado y, en mi opinión, prueba viviente de que el diseño narrativo consiste en crear tus propias reglas lógicas. De alguna manera logra unir una historia de crecimiento personal, choques culturales y generacionales de mentalidad, un levantamiento de la vida real, una invasión alienígena, la inmortalidad y clones que desarrollan su propia identidad, todo en una línea de tiempo cohesiva que abarca miles de años.</p>
+          </div>
+        </article>
+        </div>
+        <div class="item" data-slug="to-the-moon" data-title="To The Moon">
+          <p class="back"><a href="#influences">← Mis influencias</a></p>
+        <article class="inf">
+          <img class="cover" src="images/img-f8083566.jpg" alt="Portada de To The Moon" width="110" height="110">
+          <div>
+            <h3 class="inf-title">To The Moon <span class="yr">(2011)</span></h3>
+            <p class="inf-tag">El estándar de oro de la escritura de personajes creíbles</p>
+            <p>Un juego hecho en RPG Maker que debió ganar un Óscar al mejor guion. Me extendería sobre lo que lo hace tan especial para mí, pero arruinaría la experiencia de quienes aún no lo han jugado. Solo diré que si alguna vez te has sentido al margen porque tus prioridades o intereses no siempre se parecen a los de los demás, te sentirás como en casa gracias a una representación magistral.</p>
+          </div>
+        </article>
+        </div>
       </div>
     </section>
 
