@@ -329,6 +329,25 @@
   .brand,nav a,h1,h2,h3,h4,h5,.role,.tag,.steps b,h5.rolehead,details.script summary,.cast dt,.inf-tag,.linklist b,.lyric cite{font-weight:400}
   h1{letter-spacing:.01em}
   nav a{font-size:1.1rem}
+  /* project cards and detail views */
+  h4.proj .subt{text-shadow:none;-webkit-text-stroke:0;font-style:normal;text-transform:none}
+  .cards{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.2rem;max-width:980px}
+  .cards li{margin:0;max-width:none}
+  .card{display:block;height:100%;box-sizing:border-box;padding:1.4rem 1.5rem 1.3rem;background:var(--panel);border:2px solid var(--edge);border-radius:8px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  .card:hover,.card:focus-visible{border-color:var(--head);transform:translateY(-2px)}
+  .card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .card h4.proj{margin:0;font-size:clamp(1.5rem,3.2vw,2rem)}
+  .card h4.proj .subt{margin-top:.7rem;font-size:1rem}
+  .card,.card h4.proj,h4.proj .subt{text-align:left;hyphens:manual;word-spacing:normal}
+  .card .go{display:block;margin-top:1.1rem;color:var(--head);font-size:.95rem}
+  .back{margin:0 0 1.4rem;max-width:none}
+  .back a{color:var(--head);text-decoration:none;font-size:1.02rem}
+  .back a:hover{text-decoration:underline}
+  html:not(.js) .back{display:none}
+  html.js .item{display:none}
+  html.js section.view.has-item .item.on{display:block;border-top:0!important;margin-top:0!important;padding-top:1.5rem!important}
+  html.js section.view.has-item > h2,html.js section.view.has-item > .cards{display:none}
+  @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}
 </style>
 </head>
 <body>
@@ -376,7 +395,14 @@
     <section id="games" class="view" aria-labelledby="games-h">
       <h2 id="games-h">Game Projects</h2>
 
-      <div class="sub">
+      <ul class="cards">
+        <li><a class="card" href="#games/roach"><h4 class="proj roach">The Roach Approach<span class="subt">Who needs a tutorial?</span></h4><span class="go">View project</span></a></li>
+        <li><a class="card" href="#games/final-form"><h4 class="proj final">Final Form<span class="subt">The two-frame animation problem</span></h4><span class="go">View project</span></a></li>
+        <li><a class="card" href="#games/monster"><h4 class="proj mon">A monster catching text adventure<span class="subt">All rights reserved</span></h4><span class="go">View project</span></a></li>
+      </ul>
+
+      <div class="sub item" data-slug="roach" data-title="The Roach Approach">
+        <p class="back"><a href="#games">← Game Projects</a></p>
         <h4 class="proj roach">The Roach Approach<span class="subt">Who needs a tutorial?</span></h4>
         <p>A 2.5D Platformer about a cockroach trapped inside a retro games console! It was developed over the course of two months as a school team project.</p>
         <p><a href="https://mala-notisia-studios.itch.io/the-roach-approach" target="_blank" rel="noopener">Play The Roach Approach on itch.io</a></p>
@@ -419,7 +445,8 @@
         <p>As you can see, the age-old tale of a mother telling her son to turn off that damn Nintendo ends up revealing the console's inner workings to the cockroach.</p>
       </div>
 
-      <div class="sub">
+      <div class="sub item" data-slug="final-form" data-title="Final Form">
+        <p class="back"><a href="#games">← Game Projects</a></p>
         <h4 class="proj final">Final Form<span class="subt">The two-frame animation problem</span></h4>
         <img class="banner" src="images/img-dc4ce0db.jpg" alt="Final Form title logo, written in Japanese and English" width="955" height="256">
         <p>A roguelike class project I worked on over the span of two months. It's about a rabbit superhero taking on the crimelords behind a mass pharmaceutical scam.</p>
@@ -458,7 +485,8 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub item" data-slug="monster" data-title="A monster catching text adventure">
+        <p class="back"><a href="#games">← Game Projects</a></p>
         <h4 class="proj mon">A monster catching text adventure<span class="subt">All rights reserved</span></h4>
         <p>During my first year as a Game Design student, we were tasked with coding a simple rock-paper-scissors Pokémon battle simulator in the Visual Studio console. But as someone whose first dream job was becoming a Pokémon Master, I wasn’t about to let that opportunity slide without honoring the source material to the best of my ability.</p>
         <p>My deliverable grew from a simple PVE battle between Charmander and Pikachu into a roguelike story-mode adventure with a roster of over 10 Pokémon from generations 1 to 6.</p>
@@ -490,8 +518,16 @@
     <section id="writing" class="view" aria-labelledby="writing-h">
       <h2 id="writing-h">Writing Samples</h2>
 
-      <div class="sub">
-        <h4 class="proj kungfu">Movie Adaptation Sample</h4>
+      <ul class="cards">
+        <li><a class="card" href="#writing/movie-adaptation"><h4 class="proj kungfu">Movie Adaptation Sample<span class="subt">Kung fu meets Broadway drama and creative disputes</span></h4><span class="go">View sample</span></a></li>
+        <li><a class="card" href="#writing/one-shot"><h4 class="proj raimi">One-shot practice<span class="subt">You can't go wrong with writing Spider-Man; just make sure it goes wrong for him!</span></h4><span class="go">View sample</span></a></li>
+        <li><a class="card" href="#writing/blackwater-rodeo"><h4 class="proj pirate">Blackwater Rodeo<span class="subt">Pirates and cowboys join forces to track down an oil-spewing whale</span></h4><span class="go">View sample</span></a></li>
+        <li><a class="card" href="#writing/web-of-judgment"><h4 class="proj creep">Web of Judgment<span class="subt">The justice system and a spider’s web might have more in common than you think</span></h4><span class="go">View sample</span></a></li>
+      </ul>
+
+      <div class="sub item" data-slug="movie-adaptation" data-title="Movie Adaptation Sample">
+        <p class="back"><a href="#writing">← Writing Samples</a></p>
+        <h4 class="proj kungfu">Movie Adaptation Sample<span class="subt">Kung fu meets Broadway drama and creative disputes</span></h4>
         <p>As a class exercise, we were tasked to adapt a movie into a videogame, and my team's movie was Crouching Tiger, Hidden Dragon.</p>
         <p>Instead of simply replicating kung-fu action scenes, I had the idea to turn the concept into a rhythm game about actors rehearsing for a theatre play adaptation of Crouching Tiger, Hidden Dragon.</p>
         <p>This scene happens when Janet Young (playing Jen Yu) has a conversation with Leonard Doyle (playing Lo Dark Cloud) about their acting styles.</p>
@@ -611,9 +647,9 @@
         </details>
       </div>
 
-      <div class="sub">
-        <h4 class="proj raimi">One-shot practice</h4>
-        <p><em>You can't go wrong with writing Spider-Man; just make sure it goes wrong for him!</em></p>
+      <div class="sub item" data-slug="one-shot" data-title="One-shot practice">
+        <p class="back"><a href="#writing">← Writing Samples</a></p>
+        <h4 class="proj raimi">One-shot practice<span class="subt">You can't go wrong with writing Spider-Man; just make sure it goes wrong for him!</span></h4>
         <p>This is another class exercise, where we had 30 minutes to put together a game adaptation of our choice. I picked a turn-based tactics game starring Spider-Man, with Mac Gargan's Scorpion as the main villain and the classic banter between the two.</p>
 
         <details class="script">
@@ -664,8 +700,9 @@
         </details>
       </div>
 
-      <div class="sub">
-        <h4 class="proj pirate">Blackwater Rodeo</h4>
+      <div class="sub item" data-slug="blackwater-rodeo" data-title="Blackwater Rodeo">
+        <p class="back"><a href="#writing">← Writing Samples</a></p>
+        <h4 class="proj pirate">Blackwater Rodeo<span class="subt">Pirates and cowboys join forces to track down an oil-spewing whale</span></h4>
         <p>Another group project, where we had to come up with a character network and structure a tale in the style of a hero's journey.</p>
         <p>Ours was a story of cowboys and pirates in search of a mysterious whale that spewed oil instead of water. Whoever found it was promised eternal wealth.</p>
         <p>My contribution was to write a small fragment, in novel format, describing the opening acts of the tale.</p>
@@ -725,8 +762,9 @@
         </details>
       </div>
 
-      <div class="sub">
-        <h4 class="proj creep">Web of Judgment</h4>
+      <div class="sub item" data-slug="web-of-judgment" data-title="Web of Judgment">
+        <p class="back"><a href="#writing">← Writing Samples</a></p>
+        <h4 class="proj creep">Web of Judgment<span class="subt">The justice system and a spider’s web might have more in common than you think</span></h4>
         <p>An unreleased horror game developed as a team project with Mala Notisia Studios, about a fly who wakes up caught in a spider's web.</p>
         <p>Throughout the story, the fly can choose to kill or save the spider's other victims before the spider eats them.</p>
         <p>The story parallels the work of a judge (the fly) who has lost their sense of morality and an attorney (the spider, referred to as the Counselor) who believes he holds the one true notion of good and evil.</p>
@@ -1387,19 +1425,26 @@
   var ids = views.map(function(v){ return v.id; });
   var baseTitle = document.title;
 
-  function show(id, fromLoad){
-    if(ids.indexOf(id) < 0) id = ids[0];
-    views.forEach(function(v){ v.classList.toggle('active', v.id === id); });
+  function show(id, item){
+    if(ids.indexOf(id) < 0){ id = ids[0]; item = null; }
+    views.forEach(function(v){ v.classList.toggle('active', v.id === id); v.classList.remove('has-item'); });
+    var sec = document.getElementById(id), found = null;
+    Array.prototype.forEach.call(sec.querySelectorAll('.item'), function(it){
+      var on = !!item && it.getAttribute('data-slug') === item;
+      it.classList.toggle('on', on);
+      if(on) found = it;
+    });
+    if(found) sec.classList.add('has-item');
     links.forEach(function(a){
       if(a.getAttribute('href') === '#'+id) a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
     });
     var h = document.getElementById(id).querySelector('h2');
-    document.title = (id === ids[0] || !h) ? baseTitle : h.textContent + ' | ' + baseTitle;
+    document.title = found ? found.getAttribute('data-title') + ' | ' + baseTitle : ((id === ids[0] || !h) ? baseTitle : h.textContent + ' | ' + baseTitle);
     window.scrollTo({top:0, behavior:'instant'});
     window.dispatchEvent(new CustomEvent('viewshown', {detail:id}));
   }
-  function route(){ show(decodeURIComponent(location.hash.slice(1)), true); }
+  function route(){ var p = decodeURIComponent(location.hash.slice(1)).split('/'); show(p[0], p[1]); }
   window.addEventListener('hashchange', route);
   route();
 })();
