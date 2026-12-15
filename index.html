@@ -515,6 +515,15 @@
   #specialties .page.cw-family{background-image:none !important;margin-top:1.4rem}
   #specialties .page.cw-family::before{display:block !important;content:"";position:absolute;inset:0;background:url(images/bg-family.png) center/cover no-repeat;transform:rotate(-1.6deg);transform-origin:center;z-index:0;pointer-events:none}
   @media (max-width:560px){#specialties .page.cw-family::before{background-size:100% 100%}}
+
+  #specialties .page.cw-robot,#specialties .page.cw-farmer,#specialties .page.cw-family{background-image:none !important}
+  #specialties .page.cw::before{display:block !important;content:"";position:absolute;inset:-3.7%;background-repeat:no-repeat;background-position:center;background-size:100% 100%;z-index:0;pointer-events:none;transform:none}
+  #specialties .page.cw-robot::before{background-image:url(images/bg-robot.png)}
+  #specialties .page.cw-farmer::before{background-image:url(images/bg-farmer.png)}
+  #specialties .page.cw-family::before{background-image:url(images/bg-family.png);transform:rotate(-1.6deg)}
+  @media (max-width:560px){#specialties .page.cw::before{background-size:100% 100%}}
+
+  #specialties .page.cw::before{background-color:transparent !important;clip-path:none !important}
 </style>
 </head>
 <body>
