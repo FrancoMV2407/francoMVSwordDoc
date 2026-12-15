@@ -24,15 +24,15 @@
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/Inter-700.woff") format("woff")}
     :root{
-    --bg:#0A1230;          /* page navy */
-    --panel:#111C47;       /* lighter navy for cards and script pages */
-    --edge:#4C5A94;        /* outlines */
-    --line:#26356E;        /* dividers */
-    --text:#E6EBFA;
-    --muted:#A3AFD6;
-    --head:#89B3B3;        /* headings, a softened version of the Harepin teal */
-    --accent:#A9B8DA;      /* links */
-    --shadow:#1B2C6B;
+    --bg:#061A2E;          /* page navy */
+    --panel:#0B2A47;       /* lighter navy for cards and script pages */
+    --edge:#2F7FB8;        /* outlines */
+    --line:#134670;        /* dividers */
+    --text:#E8F4FA;
+    --muted:#9DC0D8;
+    --head:#5FC6C4;        /* headings, a softened version of the Harepin teal */
+    --accent:#7CC3E8;      /* links */
+    --shadow:#0071BC;
     --display:"Marcellus","Inter Site","Inter",Georgia,serif;
     --body:"DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
     --script:"Courier Prime","Courier New",Courier,monospace;
@@ -104,7 +104,7 @@
   .web svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
   .web path{fill:none;stroke:var(--head);stroke-width:3;stroke-linecap:round}
   .web circle{fill:var(--head)}
-  .bigarrow{display:block;width:clamp(80px,12vw,120px);margin:2.2rem auto 1.8rem;transform:rotate(-3deg)}
+  
   .concept{border-left:6px solid var(--head);background:var(--panel);padding:1.3rem 1.5rem;border-radius:0 6px 6px 0;max-width:720px;margin:0 auto}
   .concept p{font-size:1.1rem;max-width:none}
   .concept p:last-child{margin-bottom:0}
@@ -366,6 +366,66 @@
   .dl{margin:1.6rem 0 0;max-width:none}
   .dl a{color:var(--head);text-decoration:underline;text-underline-offset:.2em}
   .dl a:hover{color:var(--text)}
+
+  /* ===== UI frames (user artwork) ===== */
+  .cards.gamecards,.cards.wrcards{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:1.6rem;max-width:1000px}
+  .cards.gamecards .card,.cards.wrcards .card{aspect-ratio:535/404;height:auto;background:url(images/ui-game.png) center/100% 100% no-repeat;border:0;border-radius:0;padding:9% 40% 24% 7%;overflow:visible;color:#1B2340}
+  .cards.wrcards .card{background-image:url(images/ui-writing.png)}
+  .cards.gamecards .card:hover,.cards.wrcards .card:hover,.cards.gamecards .card:focus-visible,.cards.wrcards .card:focus-visible{border-color:transparent;transform:translateY(-3px) rotate(-.6deg);filter:drop-shadow(0 6px 0 rgba(137,179,179,.35))}
+  .cards.gamecards .card h4.proj,.cards.wrcards .card h4.proj{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0;line-height:1.1;text-shadow:none;-webkit-text-stroke:0}
+  .cards.gamecards .card h4.proj .subt,.cards.wrcards .card h4.proj .subt{font-size:.92rem;line-height:1.35;margin-top:.5rem;color:#44506F;font-family:var(--body)}
+  .cards.gamecards .card .go,.cards.wrcards .card .go{color:#1F5E5E;font-size:.92rem;margin-top:.7rem;font-family:var(--display)}
+  .cards .card h4.proj.roach{color:#4F7A2E}.cards .card h4.proj.final{color:#C4412F}.cards .card h4.proj.kungfu{color:#9A6B0C}
+  .cards .card h4.proj.raimi{color:#C62828;text-shadow:2px 2px 0 #9DB1F2}.cards .card h4.proj.pirate{color:#7A5628}.cards .card h4.proj.creep{color:#6B3FA0}
+  .cards .card h4.proj.mon{color:#FFCB05;-webkit-text-stroke:0;text-shadow:-1.5px -1.5px 0 #3D5ACF,1.5px -1.5px 0 #3D5ACF,-1.5px 1.5px 0 #3D5ACF,1.5px 1.5px 0 #3D5ACF,0 2px 0 #3D5ACF}
+  .cards.infcards{grid-template-columns:1fr;max-width:900px;gap:1.1rem}
+  .cards.infcards .card.ic{aspect-ratio:1347/243;background:url(images/ui-influence.png) center/100% 100% no-repeat;border:0;border-radius:0;padding:1.1% 7% 1.1% 6%;color:#1B2340;height:auto;min-height:0}
+  .cards.infcards .card.ic:hover,.cards.infcards .card.ic:focus-visible{border-color:transparent;transform:translateY(-2px);filter:drop-shadow(0 5px 0 rgba(137,179,179,.35))}
+  .cards.infcards .card.ic .thumb{border:2px solid #000}
+  .cards.infcards .card.ic h3.inf-title{color:#1B2340}
+  .cards.infcards .card.ic .inf-tag{color:#44506F}
+  .cards.infcards .card.ic .go{color:#1F5E5E;margin-top:.35rem}
+  @media (max-width:700px){
+    .cards.infcards .card.ic{aspect-ratio:auto;background:#fff;border:4px solid #000;border-radius:6px;padding:.9rem 1rem}
+    .cards.gamecards .card,.cards.wrcards .card{padding:8% 36% 22% 7%}
+  }
+  @media (max-width:430px){
+    .cards.gamecards .card,.cards.wrcards .card{aspect-ratio:auto;background:#fff;border:4px solid #000;border-radius:6px;padding:1rem 1.1rem}
+  }
+  /* framed figures */
+  .figure img,.trio img,.gallery img,figure.shot img,.pic .frame,.aside.news.hasimg .qpic,.art .frame{border:4px solid #000 !important;background:#fff;padding:6px;box-sizing:border-box;border-radius:0 !important;clip-path:polygon(0 0,100% .5%,98.6% 100%,.7% 99.4%);box-shadow:none}
+  .figure img,.trio img,.gallery img,figure.shot img{background-clip:padding-box}
+  .pic .frame,.aside.news.hasimg .qpic,.art .frame{background:#fff}
+  /* About bio */
+  .bio{background:url(images/ui-rect.png) center/100% 100% no-repeat;padding:5.5% 9% 6.5% 10%;color:#1B2340;max-width:680px;margin-top:1rem}
+  .bio h3.lead,.bio p{color:#1B2340}
+  .bio h3.lead{margin-top:0}
+  .bio p:last-child{margin-bottom:0}
+  .bio a{color:#1F5E5E}
+  @media (max-width:560px){.bio{background:#fff;border:4px solid #000;border-radius:6px;padding:1rem 1.1rem}}
+  /* Specialties dialogue windows */
+  #specialties .page{background:url(images/ui-rect.png) center/100% 100% no-repeat;border:0;border-radius:0;box-shadow:none;padding:6% 9% 7% 10%;color:#1B2340}
+  #specialties .page,#specialties .page *{color:#1B2340 !important}
+  #specialties .page .cue{font-weight:700}
+  @media (max-width:560px){#specialties .page{background:#fff;border:4px solid #000;border-radius:6px;padding:1rem 1.1rem}}
+  /* Song window */
+  .lyric.story{background:url(images/ui-song.png) center/100% 100% no-repeat;border:0;border-radius:0;padding:5% 6% 5% 22%;max-width:700px;align-items:center;color:#1B2340}
+  .lyric.story>div{background:#fff;padding:.3rem .5rem;color:#1B2340}
+  .lyric.story p{color:#1B2340}
+  .lyric.story img{border:3px solid #000;border-radius:0}
+  @media (max-width:560px){.lyric.story{background:#fff;border:4px solid #000;border-radius:6px;padding:1rem}}
+  /* arrows */
+  img.bigarrow{display:block;width:clamp(90px,14vw,140px);height:auto;margin:1.8rem auto 1.4rem}
+  img.connector{display:block;width:clamp(110px,16vw,170px);height:auto;margin:1.4rem auto .4rem}
+
+  .bio{padding:5.5% 12% 6.5% 11%}
+  .bio p{text-align:left;hyphens:manual}
+  .cards.infcards .card.ic h3 span,.cards.infcards .card.ic .inf-title span{color:#6A759A}
+
+  .portrait{aspect-ratio:1632/1931;border:0;box-shadow:none;background:transparent;border-radius:0;overflow:visible}
+  .portrait img.icon{object-fit:contain;padding:0}
+
+  .portrait{aspect-ratio:800/927}
 </style>
 </head>
 <body>
@@ -395,16 +455,17 @@
     <div class="intro">
       <figure class="portrait">
         <!-- To use a photo instead, change the src below to profile.jpg and remove class="icon" -->
-        <img class="icon" src="images/img-a24ac2be.png" alt="Ícono de un rayo">
+        <img class="icon" src="images/logo.png" alt="Logo: un rayo pálido cayendo sobre un vaso de agua">
       </figure>
       <div>
         <h1>Franco Montoya Vásquez</h1>
         <p class="role">Diseñador Narrativo y Escritor de Videojuegos</p>
         <h2 id="about-h">Sobre mí</h2>
-        <h3 class="lead">Para no hacer el cuento largo</h3>
+        <div class="bio"><h3 class="lead">Para no hacer el cuento largo</h3>
         <p>¡Soy Franco Montoya, diseñador narrativo y escritor de videojuegos, a tu servicio! Nací en Lima, Perú, en 2002.</p>
         <p>Creo firmemente que una mecánica de juego bien presentada puede contar más historias en un segundo que Tolkien en 100 años. Además, soy bastante fan de la hipérbole.</p>
         <p>Creé este espacio para compartir en qué he estado trabajando durante mi paso como estudiante de Diseño de Videojuegos y para mostrar un poco de lo que viene en el futuro.</p>
+      </div>
       </div>
     </div>
     </section>
@@ -413,7 +474,7 @@
     <section id="games" class="view" aria-labelledby="games-h">
       <h2 id="games-h">Proyectos de videojuegos</h2>
 
-      <ul class="cards">
+      <ul class="cards gamecards">
         <li><a class="card" href="#games/roach"><h4 class="proj roach">The Roach Approach<span class="subt">¿Quién necesita un tutorial?</span></h4><span class="go">Ver proyecto</span></a></li>
         <li><a class="card" href="#games/final-form"><h4 class="proj final">Final Form<span class="subt">El problema de la animación de dos cuadros</span></h4><span class="go">Ver proyecto</span></a></li>
         <li><a class="card" href="#games/monster"><h4 class="proj mon">Una aventura de texto de captura de monstruos<span class="subt">Todos los derechos reservados</span></h4><span class="go">Ver proyecto</span></a></li>
@@ -536,7 +597,7 @@
     <section id="writing" class="view" aria-labelledby="writing-h">
       <h2 id="writing-h">Muestras de escritura</h2>
 
-      <ul class="cards">
+      <ul class="cards wrcards">
         <li><a class="card" href="#writing/movie-adaptation"><h4 class="proj kungfu">Muestra de adaptación cinematográfica<span class="subt">El kung fu se encuentra con el drama de Broadway y las disputas creativas</span></h4><span class="go">Ver muestra</span></a></li>
         <li><a class="card" href="#writing/one-shot"><h4 class="proj raimi">Práctica de una sola toma<span class="subt">Escribir a Spider-Man nunca sale mal; ¡solo asegúrate de que a él le salga todo mal!</span></h4><span class="go">Ver muestra</span></a></li>
         <li><a class="card" href="#writing/blackwater-rodeo"><h4 class="proj pirate">Blackwater Rodeo<span class="subt">Piratas y vaqueros unen fuerzas para rastrear a una ballena que escupe petróleo</span></h4><span class="go">Ver muestra</span></a></li>
@@ -1280,6 +1341,8 @@
           <p class="dial">Una historia sobre escalar la montaña más alta.</p>
         </div>
 
+        <img class="connector" src="images/ui-connector.png" alt="" aria-hidden="true" width="548" height="291">
+
         <!-- the web: each chip has data-pt = question number + bullet number -->
         <div class="web" id="web">
           <h4><span>1.</span> ¿Por qué elegiría un jugador, deliberadamente, jugar un juego incremental?</h4>
@@ -1296,7 +1359,7 @@
         </div>
         <p class="sr">Conexiones entre las respuestas: participar en una interacción recurrente se conecta con la repetición, y la repetición se conecta con un mensaje de perseverancia. Los cambios ágiles de posición de las manos se conectan con los momentos emocionantes de alto riesgo. La retroalimentación exponencial gratificante se conecta con la repetición.</p>
 
-        <svg class="bigarrow" viewBox="0 0 120 150" aria-hidden="true"><path d="M42 0h36v78h32L60 150 10 78h32z" fill="#89B3B3" stroke="#0A1230" stroke-width="4" stroke-linejoin="round"/></svg>
+        <img class="bigarrow" src="images/ui-arrow.png" alt="" aria-hidden="true" width="270" height="304">
 
         <div class="concept">
           <p>Un juego de mecanografía donde mueves los dedos por un teclado para escalar una montaña aparentemente interminable.</p>
