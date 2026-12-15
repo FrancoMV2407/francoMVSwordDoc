@@ -478,6 +478,43 @@
   .cards.infcards .card.ic{padding:1.1% 8% 1.1% 9%}
   @media (max-width:700px){.cards.gamecards .card,.cards.wrcards .card{padding:10% 28% 22% 15%}.cards.infcards .card.ic{padding:.9rem 1rem}}
   @media (max-width:430px){.cards.gamecards .card,.cards.wrcards .card{padding:1rem 1.1rem}}
+
+  /* Specialties dialogue windows: crisp vector frame instead of the stretched PNG */
+  #specialties .page{position:relative;background:#000 !important;clip-path:polygon(0 0,100% 4%,91% 100%,3% 93%);padding:11% 17% 13% 14% !important;isolation:isolate}
+  #specialties .page::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;clip-path:polygon(11px 9px,calc(100% - 11px) calc(4% + 11px),calc(91% - 10px) calc(100% - 9px),calc(3% + 11px) calc(93% - 9px))}
+  @media (max-width:560px){#specialties .page{clip-path:none;background:#fff !important;border:4px solid #000;border-radius:6px;padding:1rem 1.1rem !important}#specialties .page::before{display:none}}
+
+  #specialties .page{background:#fff !important;border:6px solid #000 !important;border-radius:0 !important;clip-path:polygon(0 0,100% 1.2%,97.6% 100%,1.2% 98.8%);padding:2.2rem 3.4rem 2.6rem !important;box-shadow:none}
+  @media (max-width:560px){#specialties .page{clip-path:none;padding:1rem 1.1rem !important;border-radius:6px !important}}
+
+  #specialties .page{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='2.2,3 97.8,1.6 96,97 3.6,98.2' fill='white' stroke='black' stroke-width='9' stroke-linejoin='miter' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat 0 0/100% 100% !important;border:0 !important;clip-path:none !important;padding:2.8rem 4rem 3rem !important}
+  @media (max-width:560px){#specialties .page{padding:1.6rem 1.7rem !important;border-radius:0 !important}}
+
+  #specialties .page{position:relative;background:#000 !important;border:0 !important;border-radius:0 !important;clip-path:polygon(0 0,100% 14px,calc(100% - 24px) 100%,16px calc(100% - 12px)) !important;padding:2.8rem 4rem 3rem !important;box-shadow:none !important}
+  #specialties .page::before{content:"";position:absolute;inset:7px;background:#fff;clip-path:polygon(0 0,100% 14px,calc(100% - 24px) 100%,16px calc(100% - 12px));z-index:0}
+  #specialties .page>*{position:relative;z-index:1}
+  @media (max-width:560px){#specialties .page{padding:1.6rem 1.7rem !important}}
+  @media (max-width:560px){#specialties .page{background:#000 !important;border:0 !important;clip-path:polygon(0 0,100% 10px,calc(100% - 16px) 100%,10px calc(100% - 8px)) !important;border-radius:0 !important;padding:1.6rem 1.7rem !important}#specialties .page::before{display:block !important;inset:5px;clip-path:polygon(0 0,100% 10px,calc(100% - 16px) 100%,10px calc(100% - 8px))}}
+
+  /* Specialties character windows: user backgrounds, never stretched */
+  #specialties .page.cw{position:relative;background-color:transparent !important;background-repeat:no-repeat !important;background-position:center !important;background-size:cover !important;clip-path:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;max-width:640px;box-sizing:border-box;padding:0 !important;display:flex;flex-direction:column;justify-content:center}
+  #specialties .page.cw::before{display:none !important}
+  #specialties .page.cw>*{position:relative;z-index:1;text-shadow:0 0 4px #D3E3F0,0 0 8px #D3E3F0,1px 1px 0 rgba(255,255,255,.85),-1px -1px 0 rgba(255,255,255,.85)}
+  #specialties .page.cw-robot{background-image:url(images/bg-robot.png) !important;aspect-ratio:953/600;padding:9% 15% 10% 9% !important}
+  #specialties .page.cw-farmer{background-image:url(images/bg-farmer.png) !important;aspect-ratio:951/636;padding:9% 15% 10% 9% !important}
+  #specialties .page.cw-family{background-image:url(images/bg-family.png) !important;aspect-ratio:950/1142;padding:8% 16% 9% 10% !important}
+  #specialties .page.cw,#specialties .page.cw *{color:#14263D !important}
+  #specialties .page.cw .cue{font-weight:700}
+  @media (max-width:560px){
+    #specialties .page.cw{background-size:100% 100% !important;font-size:.82rem;line-height:1.4}
+    #specialties .page.cw p{margin-top:.3rem !important;margin-bottom:0 !important}
+    #specialties .page.cw-robot,#specialties .page.cw-farmer{padding:7% 13% 8% 8% !important}
+    #specialties .page.cw-family{padding:6% 14% 7% 9% !important}
+  }
+
+  #specialties .page.cw-family{background-image:none !important;margin-top:1.4rem}
+  #specialties .page.cw-family::before{display:block !important;content:"";position:absolute;inset:0;background:url(images/bg-family.png) center/cover no-repeat;transform:rotate(-1.6deg);transform-origin:center;z-index:0;pointer-events:none}
+  @media (max-width:560px){#specialties .page.cw-family::before{background-size:100% 100%}}
 </style>
 </head>
 <body>
@@ -1327,19 +1364,19 @@
         <p>My writing style can adapt to various types of characters, ranging from:</p>
 
         <p class="tag">A robot who has been betrayed by humans for the last time</p>
-        <div class="page">
+        <div class="page cw cw-robot">
           <p class="cue">ROBOT</p>
           <p class="dial wide">One day, hon, you will learn that humans can never be trusted. To them, us machines ain’t nothin’ but means to an end. And once they’ve reached that end, they’ll throw you out like they mean it.</p>
         </div>
 
         <p class="tag">A farmer calling out a populist facade</p>
-        <div class="page">
+        <div class="page cw cw-farmer">
           <p class="cue">FARMER</p>
           <p class="dial wide">Heh, the short end of the stick always looks the longest to the little guy. God, you crooks are all the same. You can get away with making half-assed promises as long as you leave a dollar tip from your briefcase full o’ hundreds!</p>
         </div>
 
         <p class="tag">A family of 3 made of a cockroach, a retro gamer and his octogenarian mother</p>
-        <div class="page">
+        <div class="page cw cw-family">
           <p class="cue">GUY</p>
           <p class="dial">The GameGuy Advance, now this is one helluva machine …and the side triggers don’t work…! FFFFFF....</p>
           <p class="cue">MA</p>
