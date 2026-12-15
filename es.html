@@ -1653,7 +1653,7 @@
   var shown = false;
 
   // Connections, always drawn left to right: 1.1 > 2.2, 2.2 > 3.1, 2.1 > 3.2, 1.2 > 2.2
-  var links = [['11','22'],['22','31'],['21','32'],['12','22']];
+  var links = [['11','22',0,-13],['22','31',0,0],['21','32',0,0],['12','22',0,13]];
 
   function chip(id){ return web.querySelector('[data-pt="'+id+'"]'); }
 
@@ -1673,8 +1673,8 @@
       var a = chip(pair[0]).getBoundingClientRect();
       var b = chip(pair[1]).getBoundingClientRect();
       var x1, x2, d;
-      var y1 = a.top + a.height/2 - box.top;
-      var y2 = b.top + b.height/2 - box.top;
+      var y1 = a.top + a.height/2 - box.top + (pair[2]||0);
+      var y2 = b.top + b.height/2 - box.top + (pair[3]||0);
       if(!stacked){
         x1 = a.right - box.left + 6; x2 = b.left - box.left - 6;
         var dxx = x2 - x1, dyy = y2 - y1, len2 = Math.sqrt(dxx*dxx + dyy*dyy);
