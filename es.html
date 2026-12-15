@@ -28,15 +28,15 @@
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/Inter-700.woff") format("woff")}
     :root{
-    --bg:#14426A;          /* page navy */
-    --panel:#1B5385;       /* lighter navy for cards and script pages */
-    --edge:#6BB0DE;        /* outlines */
-    --line:#2D6A9E;        /* dividers */
-    --text:#E8F4FA;
-    --muted:#BFD9EA;
-    --head:#5FC6C4;        /* headings, a softened version of the Harepin teal */
-    --accent:#7CC3E8;      /* links */
-    --shadow:#0A2F52;
+    --bg:#C4D9E9;          /* page navy */
+    --panel:#E8F1F8;       /* lighter navy for cards and script pages */
+    --edge:#0071BC;        /* outlines */
+    --line:#93B5D0;        /* dividers */
+    --text:#14263D;
+    --muted:#3A5470;
+    --head:#005A9C;        /* headings, a softened version of the Harepin teal */
+    --accent:#0B5CA0;      /* links */
+    --shadow:#8DB1CE;
     --display:"Marcellus","Inter Site","Inter",Georgia,serif;
     --body:"Action Man","DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
     --script:"Courier Prime","Courier New",Courier,monospace;
@@ -439,6 +439,25 @@
 
   .bio{padding:8% 14% 11% 13%}
   #specialties .page{padding:9% 14% 12% 14%}
+
+  .cards.gamecards .card:hover,.cards.wrcards .card:hover,.cards.gamecards .card:focus-visible,.cards.wrcards .card:focus-visible,.cards.infcards .card.ic:hover,.cards.infcards .card.ic:focus-visible{filter:none;transform:translateY(-4px);background-color:transparent}
+  .cards .card>*{position:relative;z-index:1}
+  .cards .card:hover h4.proj .subt{color:#44506F}
+  .cards .card:hover .go{color:#1F5E5E;text-decoration:underline}
+
+  h1,h2,h3,h4,h5,.brand,nav a,.role,.tag,.steps b,h5.rolehead,details.script summary,.cast dt,.inf-tag,.linklist b,.lyric cite{font-family:"Action Man","Marcellus",Georgia,serif}
+  h4.proj .subt,.card .go,.back a,.h3sub{font-family:"Action Man","DM Sans",sans-serif}
+
+  h4.proj.roach{color:#4F7A2E}h4.proj.final{color:#C4412F}h4.proj.kungfu{color:#9A6B0C}h4.proj.raimi{color:#C62828;text-shadow:2px 2px 0 #9DB1F2}
+  h4.proj.pirate{color:#7A5628;text-shadow:none}h4.proj.creep{color:#6B3FA0}
+  h4.proj.mon{text-shadow:-1.5px -1.5px 0 #3D5ACF,1.5px -1.5px 0 #3D5ACF,-1.5px 1.5px 0 #3D5ACF,1.5px 1.5px 0 #3D5ACF,0 2px 0 #3D5ACF}
+  .bio{background:none;padding:0;max-width:none;margin-top:1rem;color:var(--text)}
+  .bio h3.lead,.bio p{color:var(--text)}
+  .bio p{text-align:left}
+  .bio a{color:var(--accent)}
+  @media (max-width:560px){.bio{background:none;border:0;padding:0}}
+  .cards .card:hover .go{text-decoration:underline}
+  .card,.cards .card{--text:#1B2340}
 </style>
 </head>
 <body>
