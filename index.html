@@ -20,21 +20,25 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lilita-one/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/marcellus/400.css">
 <style>
+  @font-face{font-family:"Action Man";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/ActionMan-Regular.ttf") format("truetype")}
+  @font-face{font-family:"Action Man";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/ActionMan-Bold.ttf") format("truetype")}
+  @font-face{font-family:"Action Man";font-weight:400;font-style:italic;font-display:swap;src:url("fonts/ActionMan-Italic.ttf") format("truetype")}
+  @font-face{font-family:"Action Man";font-weight:700;font-style:italic;font-display:swap;src:url("fonts/ActionMan-BoldItalic.ttf") format("truetype")}
   @font-face{font-family:"Inter Site";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/Inter-500.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/Inter-600.woff") format("woff")}
   @font-face{font-family:"Inter Site";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/Inter-700.woff") format("woff")}
     :root{
-    --bg:#061A2E;          /* page navy */
-    --panel:#0B2A47;       /* lighter navy for cards and script pages */
-    --edge:#2F7FB8;        /* outlines */
-    --line:#134670;        /* dividers */
+    --bg:#14426A;          /* page navy */
+    --panel:#1B5385;       /* lighter navy for cards and script pages */
+    --edge:#6BB0DE;        /* outlines */
+    --line:#2D6A9E;        /* dividers */
     --text:#E8F4FA;
-    --muted:#9DC0D8;
+    --muted:#BFD9EA;
     --head:#5FC6C4;        /* headings, a softened version of the Harepin teal */
     --accent:#7CC3E8;      /* links */
-    --shadow:#0071BC;
+    --shadow:#0A2F52;
     --display:"Marcellus","Inter Site","Inter",Georgia,serif;
-    --body:"DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
+    --body:"Action Man","DM Sans Variable","DM Sans",system-ui,"Segoe UI",sans-serif;
     --script:"Courier Prime","Courier New",Courier,monospace;
     --tech:"Orbitron Variable","Orbitron","Trebuchet MS",system-ui,sans-serif;
     --space:"Michroma","Eurostile","Arial Black",system-ui,sans-serif;
@@ -425,6 +429,15 @@
   .portrait img.icon{object-fit:contain;padding:0}
 
   .portrait{aspect-ratio:800/927}
+
+  .web{column-gap:clamp(3.5rem,9vw,7rem)}
+  .bio{padding:7% 14% 8% 13%}
+  #specialties .page{padding:8% 14% 9% 14%}
+  .lyric.story{padding:6.5% 9% 6.5% 24%}
+  @media (max-width:560px){.web{column-gap:0}}
+
+  .bio{padding:8% 14% 11% 13%}
+  #specialties .page{padding:9% 14% 12% 14%}
 </style>
 </head>
 <body>
@@ -1320,8 +1333,6 @@
           <p class="dial">A story about climbing the highest mountain.</p>
         </div>
 
-        <img class="connector" src="images/ui-connector.png" alt="" aria-hidden="true" width="548" height="291">
-
         <!-- the web: each chip has data-pt = question number + bullet number -->
         <div class="web" id="web">
           <h4><span>1.</span> Why would a player deliberately choose to play an incremental game?</h4>
@@ -1587,6 +1598,7 @@
   function draw(){
     var old = web.querySelector('svg.lines');
     if(old) old.remove();
+    web.querySelectorAll('img.lnk').forEach(function(i){ i.remove(); });
     var svg = document.createElementNS(NS,'svg');
     svg.setAttribute('class','lines');
     svg.setAttribute('aria-hidden','true');
@@ -1602,6 +1614,16 @@
       var y1 = a.top + a.height/2 - box.top;
       var y2 = b.top + b.height/2 - box.top;
       if(!stacked){
+        x1 = a.right - box.left + 6; x2 = b.left - box.left - 6;
+        var dxx = x2 - x1, dyy = y2 - y1, len2 = Math.sqrt(dxx*dxx + dyy*dyy);
+        var im = document.createElement('img');
+        im.className = 'lnk'; im.src = 'images/ui-connector-h.png'; im.alt = ''; im.setAttribute('aria-hidden','true');
+        var w2 = len2 + 6, h2 = Math.min(26, w2 * 0.3);
+        im.style.cssText = 'position:absolute;z-index:2;pointer-events:none;width:'+w2+'px;height:'+h2+'px;left:'+((x1+x2)/2 - w2/2)+'px;top:'+((y1+y2)/2 - h2/2)+'px;transform:rotate('+(Math.atan2(dyy,dxx)*180/Math.PI - 2.9)+'deg)';
+        web.appendChild(im);
+        return;
+      }
+      if(false){
         x1 = a.right - box.left; x2 = b.left - box.left;
         var dx = (x2 - x1) * 0.55;
         d = 'M'+x1+' '+y1+' C'+(x1+dx)+' '+y1+' '+(x2-dx)+' '+y2+' '+x2+' '+y2;
